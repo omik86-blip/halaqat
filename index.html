@@ -11,7 +11,9 @@
 <title>متابعة الحلقات — مؤسسة حمد بن خالد</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
 :root{
   --navy:#15326B;--sky:#0095D9;--sky-t:#0070A8;--bg:#F3F8FC;--card:#FFFFFF;--ink:#10223F;--ink2:#3D4F6B;--muted:#4A5D78;
@@ -21,13 +23,21 @@
   font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{margin:0;background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}
 body{min-height:100vh}
 button,input,select,textarea{font-family:inherit;font-size:15px;color:var(--ink)}
+button,a,.seg,.gbtn{touch-action:manipulation}
+/* الآيفون يكبّر الصفحة عند التركيز على حقل خطه أقل من 16px */
+input,select,textarea,.inp,.stepper input{font-size:16px!important}
+input,select,textarea{border-radius:10px;-webkit-appearance:none;appearance:none}
+select.inp{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234A5D78' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 10px center;padding-left:28px}
+details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:' ▾';color:var(--muted)}details[open]>summary::after{content:' ▴'}
 a{color:var(--sky-t);text-decoration:none}
 #app{max-width:560px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:var(--bg)}
 .wide #app{max-width:1100px}
-.hdr{background:var(--navy);color:#fff;padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px;position:sticky;top:0;z-index:5}
+.hdr{background:var(--navy);color:#fff;padding:calc(14px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 16px calc(16px + env(safe-area-inset-left));display:flex;flex-direction:column;gap:12px;position:sticky;top:0;z-index:5}
 .hdr-row{display:flex;align-items:center;gap:10px}
 .hdr .logo{width:40px;height:40px;border-radius:50%;background:#fff;object-fit:contain;flex-shrink:0}
 .hdr .t1{font-size:17px;font-weight:700}
@@ -42,7 +52,7 @@ a{color:var(--sky-t);text-decoration:none}
 .day.on{background:#fff;color:var(--navy)}.day.on .dd{font-weight:700}
 .day.today:not(.on){box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
 .day.arrow{background:transparent;font-size:20px;justify-content:center}
-main.pg{flex:1;padding:14px 16px 96px;display:flex;flex-direction:column;gap:12px}
+main.pg{flex:1;padding:14px calc(16px + env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));display:flex;flex-direction:column;gap:12px}
 .card{background:var(--card);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
 .card.hl{border:2px solid var(--sky)}
 .card.dash{border:1px dashed #9CC9E6}
@@ -94,7 +104,7 @@ textarea.inp{padding:10px;min-height:88px}
 .nav a.on{color:var(--navy);font-weight:700}
 .nav .badge{position:absolute;top:2px;inset-inline-start:calc(50% + 6px);background:#D97706;color:#fff;border-radius:999px;font-size:10px;min-width:16px;height:16px;line-height:16px;text-align:center;padding:0 4px}
 .footer-bar{position:sticky;bottom:0;background:#fff;border-top:1px solid #DCE6F0;padding:12px 16px calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;z-index:4}
-.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:50;max-width:90vw;box-shadow:0 6px 20px rgba(0,0,0,.2);opacity:0;transition:opacity .2s;pointer-events:none}
+.toast{position:fixed;bottom:calc(90px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:50;max-width:90vw;box-shadow:0 6px 20px rgba(0,0,0,.2);opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:1}
 .modal-bg{position:fixed;inset:0;background:rgba(16,34,63,.45);z-index:40;display:flex;align-items:flex-end;justify-content:center}
 .modal{background:#fff;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));width:100%;max-width:560px;max-height:90vh;overflow:auto;display:flex;flex-direction:column;gap:12px}
@@ -121,7 +131,7 @@ table.tbl th{color:var(--muted);font-weight:600}
 <div id="app"><div class="empty" style="padding-top:40vh">جارٍ التحميل…</div></div>
 <script>
 'use strict';
-const APP_VERSION = '202611280102';
+const APP_VERSION = '202611280251';
 const LOGO = 'data:image/png;base64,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';
 // ============ البيانات المرجعية الثابتة ============
 const SURAH_NAMES = ['الفاتحة','البقرة','آل عمران','النساء','المائدة','الأنعام','الأعراف','الأنفال','التوبة','يونس','هود','يوسف','الرعد','إبراهيم','الحجر','النحل','الإسراء','الكهف','مريم','طه','الأنبياء','الحج','المؤمنون','النور','الفرقان','الشعراء','النمل','القصص','العنكبوت','الروم','لقمان','السجدة','الأحزاب','سبأ','فاطر','يس','الصافات','ص','الزمر','غافر','فصلت','الشورى','الزخرف','الدخان','الجاثية','الأحقاف','محمد','الفتح','الحجرات','ق','الذاريات','الطور','النجم','القمر','الرحمن','الواقعة','الحديد','المجادلة','الحشر','الممتحنة','الصف','الجمعة','المنافقون','التغابن','الطلاق','التحريم','الملك','القلم','الحاقة','المعارج','نوح','الجن','المزمل','المدثر','القيامة','الإنسان','المرسلات','النبأ','النازعات','عبس','التكوير','الانفطار','المطففين','الانشقاق','البروج','الطارق','الأعلى','الغاشية','الفجر','البلد','الشمس','الليل','الضحى','الشرح','التين','العلق','القدر','البينة','الزلزلة','العاديات','القارعة','التكاثر','العصر','الهمزة','الفيل','قريش','الماعون','الكوثر','الكافرون','النصر','المسد','الإخلاص','الفلق','الناس'];
@@ -551,7 +561,8 @@ const Sync = {
   emit() { this.listeners.forEach((fn) => { try { fn(); } catch (e) { console.error(e); } }); },
   pendingCount() { return Array.from(Store.outbox.values()).filter((o) => !o.error).length; },
   start() {
-    clearInterval(this.timer);
+    if (this.started) return;
+    this.started = true;
     this.timer = setInterval(() => { if (navigator.onLine) this.run(); }, 5 * 60 * 1000);
     window.addEventListener('online', () => this.run());
     window.addEventListener('offline', () => this.emit());
@@ -715,6 +726,7 @@ const ICON = {
   plus: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
   info: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>',
   tasks: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',
+  share: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;flex-shrink:0"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>',
   wifiOff: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><path d="M1 1l22 22M16.7 11.1A10.9 10.9 0 0 1 19 12.6M5 12.6a11 11 0 0 1 5.2-2.5M10.7 5a16 16 0 0 1 12.3 4.6M1 9.6a16 16 0 0 1 4.7-2.9M8.5 16.1a6 6 0 0 1 7 0M12 20h.01"/></svg>'
 };
 
@@ -813,24 +825,78 @@ function joinLink(url, token, name) {
   return location.origin + location.pathname + '#join=' + b64urlEncode(JSON.stringify({ u: url, t: token, n: name || '' }));
 }
 
+// ---- بيئة الجهاز ----
+const ENV = {
+  ios: /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1),
+  android: /Android/i.test(navigator.userAgent),
+  standalone: () => navigator.standalone === true || !!(window.matchMedia && matchMedia('(display-mode: standalone)').matches),
+  inApp: /FBAN|FBAV|Instagram|Line\/|WhatsApp|Snapchat|; wv\)/i.test(navigator.userAgent),
+  installPrompt: null
+};
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ENV.installPrompt = e; if (APP.config && APP.route === '/agenda') render(); });
+window.addEventListener('appinstalled', () => { ENV.installPrompt = null; });
+
+// يستخرج بيانات التفعيل من رابط كامل أو من الجزء بعد #join=
+function parseJoin(text) {
+  const t = String(text || '').trim();
+  const m = /#join=([A-Za-z0-9_\-]+)/.exec(t) || /^([A-Za-z0-9_\-]{30,})$/.exec(t);
+  if (!m) return null;
+  try { const d = JSON.parse(b64urlDecode(m[1])); return d && d.u && d.t ? d : null; } catch (e) { return null; }
+}
+
 function viewActivate(pre = {}) {
+  const iosApp = ENV.ios && ENV.standalone();
   mount(header('تفعيل النظام', 'نظام متابعة حلقات القرآن الكريم', { noSync: true }) +
     '<main class="pg" style="padding-bottom:24px">' +
-    '<div class="card"><div class="h2">مرحباً بك</div><div class="sub" style="line-height:1.8">إذا وصلك <b>رابط تفعيل</b> من إدارة المركز فافتحه مباشرة وسيُفعَّل النظام تلقائياً. أما المدير فيُدخل رابط الخادم ورمزه هنا.</div></div>' +
-    '<form class="card" id="actForm"><label class="fld">رابط الخادم (ينتهي بـ /exec)<input class="inp mono" name="url" required inputmode="url" autocomplete="off" value="' + esc(pre.u || '') + '" placeholder="https://script.google.com/macros/s/…/exec"></label>' +
-    '<label class="fld">الرمز<input class="inp mono" name="token" required autocomplete="off" value="' + esc(pre.t || '') + '" placeholder="D-XXXX-XXXX-XXXX-XXXX"></label>' +
-    '<button class="btn block" type="submit" id="actBtn">تفعيل</button><div class="small" id="actMsg" role="status"></div></form></main>');
+    '<div class="card"><div class="h2">' + (iosApp ? 'خطوة أخيرة' : 'مرحباً بك') + '</div><div class="sub" style="line-height:1.8">' +
+    (iosApp ? 'انسخ <b>رابط التفعيل</b> من رسالة واتساب (اضغط على الرابط مطولاً ثم «نسخ»)، ثم ارجع هنا واضغط «لصق رابط التفعيل».'
+      : 'إذا وصلك <b>رابط تفعيل</b> من إدارة المركز فافتحه مباشرة، أو الصقه هنا. أما المدير فيُدخل رابط الخادم ورمزه في الأسفل.') + '</div>' +
+    '<button class="btn block" type="button" data-act="pasteJoin">لصق رابط التفعيل</button>' +
+    '<label class="fld">أو الصق الرابط يدوياً<input class="inp mono" id="joinBox" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://…#join=…"></label></div>' +
+    '<details class="card"' + (pre.u ? ' open' : '') + '><summary class="h2" style="cursor:pointer;min-height:32px">دخول المدير (رابط الخادم والرمز)</summary>' +
+    '<form id="actForm" style="display:flex;flex-direction:column;gap:10px;margin-top:10px"><label class="fld">رابط الخادم (ينتهي بـ /exec)<input class="inp mono" name="url" required inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" value="' + esc(pre.u || '') + '" placeholder="https://script.google.com/macros/s/…/exec"></label>' +
+    '<label class="fld">الرمز<input class="inp mono" name="token" required autocomplete="off" autocapitalize="characters" spellcheck="false" value="' + esc(pre.t || '') + '" placeholder="D-XXXX-XXXX-XXXX-XXXX"></label>' +
+    '<button class="btn block" type="submit" id="actBtn">تفعيل</button></form></details><div class="small" id="actMsg" role="status" style="padding:0 4px;font-size:14px"></div></main>');
   $('#actForm').onsubmit = async (ev) => {
     ev.preventDefault();
     const f = ev.target;
-    await activate(f.url.value.trim(), f.token.value.trim());
+    await activate(f.url.value.trim(), f.token.value.trim().toUpperCase());
   };
+  const jb = $('#joinBox');
+  jb.addEventListener('input', () => { const d = parseJoin(jb.value); if (d) activate(d.u, d.t, d.n); });
+}
+
+// الآيفون: Safari والتطبيق المثبّت لكلٍّ منهما تخزين منفصل، فنوجّه للتثبيت أولاً
+function viewIosInstall(data) {
+  APP.pendingJoin = data;
+  mount(header('ثبّت التطبيق على جوالك', data.n ? 'أهلاً ' + data.n : 'نظام متابعة الحلقات', { noSync: true }) +
+    '<main class="pg" style="padding-bottom:24px">' +
+    (ENV.inApp ? '<div class="banner warn" style="line-height:1.7">أنت داخل متصفح واتساب. اضغط زر المشاركة أو ⋯ ثم <b>«فتح في Safari»</b>، وأكمل الخطوات من هناك.</div>' : '') +
+    '<div class="banner info" style="line-height:1.7">في الآيفون يجب تثبيت التطبيق على الشاشة الرئيسية قبل التفعيل، حتى تبقى بياناتك محفوظة ويعمل دون إنترنت.</div>' +
+    '<div class="card"><div class="row"><span class="pill t-info">1</span><b>انسخ رابط التفعيل</b></div><button class="btn block" data-act="copyJoin">نسخ رابط التفعيل</button></div>' +
+    '<div class="card"><div class="row"><span class="pill t-info">2</span><b>أضف التطبيق إلى الشاشة الرئيسية</b></div><div class="sub" style="line-height:1.9">اضغط زر <b>المشاركة</b> ' + ICON.share + ' (أسفل الشاشة، أو أعلاها في الآيباد)، ثم اختر <b>«إضافة إلى الشاشة الرئيسية»</b>، ثم <b>«إضافة»</b>.<br>إذا لم تجد هذا الخيار فافتح الرابط في <b>Safari</b> أولاً.</div></div>' +
+    '<div class="card"><div class="row"><span class="pill t-info">3</span><b>افتح التطبيق من الأيقونة</b></div><div class="sub" style="line-height:1.9">افتح أيقونة «متابعة الحلقات» من الشاشة الرئيسية، واضغط <b>«لصق رابط التفعيل»</b>.</div></div>' +
+    '<button class="btn sec block" data-act="activateHere">التفعيل هنا في المتصفح (غير مستحسن)</button><div class="small" id="actMsg" role="status"></div></main>');
+}
+function iosHowto() {
+  modal('<div class="h1">تثبيت التطبيق على الآيفون</div><div class="sub" style="line-height:2;font-size:14px">1. افتح الرابط في <b>Safari</b>.<br>2. اضغط زر المشاركة ' + ICON.share + '.<br>3. اختر <b>«إضافة إلى الشاشة الرئيسية»</b> ثم <b>«إضافة»</b>.<br>4. افتح التطبيق من الأيقونة، ثم فعّله برابط التفعيل نفسه.<br><br><b>مهم:</b> أرسل التسميعات (زر المزامنة) قبل التبديل إلى التطبيق المثبّت، لأن بيانات Safari لا تنتقل إليه.</div><button class="btn block" data-act="closeModal">حسناً</button>');
+}
+
+function installCard() {
+  if (!APP.config || ENV.standalone() || Store.meta.installDismissed) return '';
+  if (ENV.ios) return '<div class="banner warn" style="flex-direction:column;align-items:stretch;gap:8px"><div class="row" style="align-items:flex-start">' + ICON.share + '<span class="grow" style="line-height:1.6">ثبّت التطبيق على الشاشة الرئيسية؛ فالآيفون قد يحذف بيانات المواقع غير المستخدمة لأسبوع.</span></div>' +
+    '<div class="row" style="gap:8px"><button class="btn sm grow" data-act="iosHowto">طريقة التثبيت</button><button class="btn sec sm" data-act="dismissInstall">لاحقاً</button></div></div>';
+  if (ENV.installPrompt) return '<div class="banner info"><span class="grow">ثبّت التطبيق على جوالك ليفتح بشاشة كاملة ويعمل دون إنترنت.</span><button class="btn sm" data-act="installApp">تثبيت</button><button class="btn sec sm" data-act="dismissInstall" aria-label="إخفاء">✕</button></div>';
+  return '';
 }
 
 async function activate(url, token, name) {
   const msg = $('#actMsg'), btn = $('#actBtn');
   const say = (t, bad) => { if (msg) { msg.textContent = t; msg.style.color = bad ? 'var(--bad)' : 'var(--muted)'; } };
   if (!/^https:\/\/.+/.test(url) && !/^http:\/\/(localhost|127\.0\.0\.1)/.test(url)) { say('الرابط يجب أن يبدأ بـ https://', true); return; }
+  if (APP.config && APP.config.token === token && APP.config.url === url) {
+    toast('هذا الجهاز مفعّل مسبقاً بهذا الرابط'); history.replaceState(null, '', location.pathname + '#/agenda'); render(); return;
+  }
   if (btn) btn.disabled = true;
   say('جارٍ التحقق من الرمز…');
   try {
@@ -847,6 +913,7 @@ async function activate(url, token, name) {
     await Store.setMeta('deviceId', APP.deviceId);
     say('تم التحقق. جارٍ تنزيل بيانات الحلقة…');
     await Sync.run({ throwErrors: true });
+    Sync.start();
     if (!APP.config.name && APP.config.staffId) { APP.config.name = Q.staffName(APP.config.staffId); await Store.setMeta('config', APP.config); }
     toast('تم التفعيل بنجاح');
     history.replaceState(null, '', location.pathname + '#/agenda');
@@ -935,7 +1002,7 @@ function viewAgenda(p) {
   const hChips = halaqat.length > 1 ? '<div class="tabs">' + [['', 'الكل']].concat(halaqat.map((h) => [h.id, h.name])).map(([id, n]) =>
     '<button class="seg pillish ' + (hSel === id ? 'on' : '') + '" data-act="agHal" data-h="' + esc(id) + '">' + esc(n) + '</button>').join('') + '</div>' : '';
   mount(header(title, sub, { extra: days }) +
-    '<main class="pg">' + (!navigator.onLine ? '<div class="banner warn">' + ICON.wifiOff + 'لا يوجد اتصال: سيُحفظ التسميع على جهازك ويُرسل لاحقاً.</div>' : '') +
+    '<main class="pg">' + installCard() + (!navigator.onLine ? '<div class="banner warn">' + ICON.wifiOff + 'لا يوجد اتصال: سيُحفظ التسميع على جهازك ويُرسل لاحقاً.</div>' : '') +
     hChips +
     (!isWorkDay(date) ? '<div class="banner info">هذا اليوم ليس من أيام الدوام.</div>' : '') +
     '<div class="card"><div class="between"><span class="h2">' + (date === today ? 'تسميع اليوم' : esc(dayLabel(date))) + '</span><span class="sub"><b style="color:var(--navy);font-size:18px">' + doneN + '</b> من ' + rows.length + ' طالباً</span></div>' +
@@ -1281,7 +1348,7 @@ function viewSync() {
   };
   const s = Q.settings(), c = APP.config;
   const roleName = { director: 'المدير', supervisor: 'مشرف', sheikh: 'شيخ / معلمة' }[c.role] || c.role;
-  mount(header('المزامنة', (s.section === 'girls' ? 'قسم البنات' : 'قسم البنين') + ' · ' + (s.batch || '')) + '<main class="pg">' +
+  mount(header('المزامنة', (s.section === 'girls' ? 'قسم البنات' : 'قسم البنين') + ' · ' + (s.batch || '')) + '<main class="pg">' + installCard() +
     (!navigator.onLine ? '<div class="banner warn">' + ICON.wifiOff + '<div><div>لا يوجد اتصال بالإنترنت</div><div style="font-weight:400">التسميع محفوظ على جهازك، وسيُرسَل تلقائياً عند عودة الاتصال.</div></div></div>' : '') +
     (Sync.lastError && navigator.onLine ? '<div class="banner bad">' + esc(apiMsg(Sync.lastError)) + '</div>' : '') +
     '<div class="card" style="align-items:center;text-align:center;gap:4px"><span class="sub">بانتظار الإرسال</span><span class="big-num">' + pending.length + '</span><span class="sub">' + (pending.length ? 'محفوظة على هذا الجهاز فقط' : 'كل البيانات وصلت إلى المركز') + '</span></div>' +
@@ -1479,7 +1546,7 @@ async function issueLink(staffId) {
     if (Store.outbox.has('Staff:' + staffId)) throw new ApiError('NOT_SYNCED');
     const r = await Api.call('issueToken', { staffId });
     const link = joinLink(APP.config.url, r.token, s.name);
-    const msg = 'السلام عليكم ' + s.name + '،\nهذا رابط تفعيل نظام متابعة الحلقات الخاص بك. افتحه من جوالك، ثم أضفه إلى الشاشة الرئيسية:\n' + link + '\n\nالرابط خاص بك، فلا تشاركه مع أحد.';
+    const msg = 'السلام عليكم ' + s.name + '،\nهذا رابط تفعيل نظام متابعة الحلقات الخاص بك:\n' + link + '\n\n• أندرويد: افتحه في Chrome، ثم «تثبيت التطبيق».\n• آيفون: افتحه في Safari واتبع الخطوات الظاهرة.\n\nالرابط خاص بك، فلا تشاركه مع أحد.';
     const phone = digits(s.phone);
     modal('<div class="h1">رابط تفعيل ' + esc(s.name) + '</div><div class="banner warn">الرابط خاص بهذا الشخص ويمنحه صلاحية الدخول. أرسله له مباشرة فقط.</div>' +
       '<div class="card mono" style="box-shadow:none;background:var(--bg)">' + esc(link) + '</div>' +
@@ -1599,6 +1666,38 @@ const ACTIONS = {
       'عبدالله خالد,2016-04-12,خالد محمد,55102030,' + (h ? h.name : 'اسم الحلقة') + ',النبأ\n');
   },
   issueLink: (d) => issueLink(d.id),
+  // التفعيل والتثبيت
+  pasteJoin: async () => {
+    let text = '';
+    try { text = await navigator.clipboard.readText(); } catch (e) { /* غير مسموح */ }
+    const d = parseJoin(text);
+    if (d) { activate(d.u, d.t, d.n); return; }
+    const jb = $('#joinBox'); if (jb) jb.focus();
+    toast(text ? 'المحتوى المنسوخ ليس رابط تفعيل' : 'الصق الرابط في الحقل: اضغط مطولاً ثم «لصق»', 4000);
+  },
+  copyJoin: async () => {
+    const d = APP.pendingJoin; if (!d) return;
+    const link = joinLink(d.u, d.t, d.n);
+    try { await navigator.clipboard.writeText(link); toast('نُسخ رابط التفعيل. أكمل الخطوة 2'); }
+    catch (e) {
+      modal('<div class="h1">انسخ الرابط</div><div class="sub">اضغط مطولاً على الرابط ثم «تحديد الكل» ثم «نسخ».</div><textarea class="inp mono" readonly style="min-height:120px">' + esc(link) + '</textarea><button class="btn block" data-act="closeModal">تم</button>',
+        (m) => { const ta = m.querySelector('textarea'); ta.focus(); ta.select(); });
+    }
+  },
+  activateHere: async () => {
+    const d = APP.pendingJoin; if (!d) return;
+    const ok = await confirmBox('التفعيل في المتصفح', 'سيعمل النظام هنا، لكن بياناته منفصلة عن التطبيق إن ثبّته لاحقاً، وقد يحذفها الآيفون إذا لم يُفتح الموقع أسبوعاً. احرص على المزامنة دائماً.', 'متابعة');
+    if (!ok) return;
+    viewActivate({}); activate(d.u, d.t, d.n);
+  },
+  iosHowto: () => iosHowto(),
+  dismissInstall: async () => { await Store.setMeta('installDismissed', Date.now()); render(); },
+  installApp: async () => {
+    if (!ENV.installPrompt) return;
+    ENV.installPrompt.prompt();
+    try { await ENV.installPrompt.userChoice; } catch (e) { /* لا شيء */ }
+    ENV.installPrompt = null; render();
+  },
   syncStatus: () => loadSyncStatus()
 };
 
@@ -1655,18 +1754,21 @@ async function boot() {
   if (location.hash.startsWith('#join=')) handleJoin();
   else render();
   if (APP.config) { Sync.start(); if (navigator.onLine) Sync.run(); }
+  window.addEventListener('pageshow', (e) => { if (e.persisted && APP.config && navigator.onLine) Sync.run(); });
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 }
 function handleJoin() {
-  let data = null;
-  try { data = JSON.parse(b64urlDecode(location.hash.slice(6))); } catch (e) { /* رابط تالف */ }
+  const data = parseJoin(location.hash);
   history.replaceState(null, '', location.pathname);
-  if (!data || !data.u || !data.t) { APP.config = APP.config || null; toast('رابط التفعيل غير صالح'); render(); return; }
-  viewActivate({ u: data.u, t: data.t });
-  activate(data.u, data.t, data.n).then(() => { if (APP.config) Sync.start(); });
+  if (!data) { toast('رابط التفعيل غير صالح'); render(); return; }
+  if (APP.config && APP.config.token === data.t && APP.config.url === data.u) { toast('هذا الجهاز مفعّل مسبقاً'); render(); return; }
+  // الآيفون في Safari: التثبيت أولاً لأن تخزين Safari منفصل عن التطبيق المثبّت
+  if (ENV.ios && !ENV.standalone() && !APP.config) { viewIosInstall(data); return; }
+  viewActivate({});
+  activate(data.u, data.t, data.n);
 }
 boot();
 
