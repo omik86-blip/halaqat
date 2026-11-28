@@ -1,5 +1,5 @@
 // عامل الخدمة: يحفظ ملفات التطبيق للعمل دون إنترنت. البيانات نفسها في IndexedDB.
-const CACHE = 'hbkh-app-202611280307';
+const CACHE = 'hbkh-app-202611280327';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
