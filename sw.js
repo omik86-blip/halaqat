@@ -1,5 +1,5 @@
 // عامل الخدمة: يحفظ ملفات التطبيق للعمل دون إنترنت. البيانات نفسها في IndexedDB.
-const CACHE = 'hbkh-app-202611281232';
+const CACHE = 'hbkh-app-202611281700';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -29,11 +29,14 @@ async function pushMessages() {
     const hit = await (await caches.open('hbkh-push')).match('/__push-cfg');
     const cfg = hit ? await hit.json() : { servers: [] };
     for (const url of cfg.servers || []) {
-      try {
-        const r = await fetch(url, { method: 'POST', redirect: 'follow', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'pushInbox', endpoint: sub && sub.endpoint }) });
-        const j = await r.json();
-        if (j.ok && j.messages) msgs = msgs.concat(j.messages);
-      } catch (e) { /* خادم غير متاح */ }
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try {
+          const r = await fetch(url, { method: 'POST', redirect: 'follow', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'pushInbox', endpoint: sub && sub.endpoint }) });
+          const j = await r.json();
+          if (j.ok && j.messages) msgs = msgs.concat(j.messages);
+          break;
+        } catch (e) { await new Promise((res) => setTimeout(res, 1000 + Math.random() * 3000)); } // ازدحام: محاولة ثانية بعد ثوانٍ
+      }
     }
   } catch (e) { /* لا شيء */ }
   return msgs;
