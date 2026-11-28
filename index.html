@@ -161,10 +161,11 @@ table.tbl th{color:var(--muted);font-weight:600}
 <div id="app"><div class="empty" style="padding-top:40vh">جارٍ التحميل…</div></div>
 <script>
 'use strict';
-const APP_VERSION = '202611280409';
+const APP_VERSION = '202611281232';
 const LOGO = 'data:image/png;base64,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';
 // QR Code Generator for JavaScript — Copyright (c) 2009 Kazuhiko Arase — MIT License (https://github.com/kazuhikoarase/qrcode-generator)
 var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1})},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(n*r,o*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}(function(){return qrcode});
+
 // ============ البيانات المرجعية الثابتة ============
 const SURAH_NAMES = ['الفاتحة','البقرة','آل عمران','النساء','المائدة','الأنعام','الأعراف','الأنفال','التوبة','يونس','هود','يوسف','الرعد','إبراهيم','الحجر','النحل','الإسراء','الكهف','مريم','طه','الأنبياء','الحج','المؤمنون','النور','الفرقان','الشعراء','النمل','القصص','العنكبوت','الروم','لقمان','السجدة','الأحزاب','سبأ','فاطر','يس','الصافات','ص','الزمر','غافر','فصلت','الشورى','الزخرف','الدخان','الجاثية','الأحقاف','محمد','الفتح','الحجرات','ق','الذاريات','الطور','النجم','القمر','الرحمن','الواقعة','الحديد','المجادلة','الحشر','الممتحنة','الصف','الجمعة','المنافقون','التغابن','الطلاق','التحريم','الملك','القلم','الحاقة','المعارج','نوح','الجن','المزمل','المدثر','القيامة','الإنسان','المرسلات','النبأ','النازعات','عبس','التكوير','الانفطار','المطففين','الانشقاق','البروج','الطارق','الأعلى','الغاشية','الفجر','البلد','الشمس','الليل','الضحى','الشرح','التين','العلق','القدر','البينة','الزلزلة','العاديات','القارعة','التكاثر','العصر','الهمزة','الفيل','قريش','الماعون','الكوثر','الكافرون','النصر','المسد','الإخلاص','الفلق','الناس'];
 const SURAH_AYAHS = [7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
@@ -575,7 +576,7 @@ const Api = {
       res = await fetch(cfg.url, {
         method: 'POST', redirect: 'follow', signal: ctl.signal,
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(Object.assign({}, body, { action, token: cfg.token }))
+        body: JSON.stringify(Object.assign({}, body, { action, token: cfg.token, sk: cfg.sk || undefined }))
       });
     } catch (e) {
       throw new ApiError(e.name === 'AbortError' ? 'TIMEOUT' : 'NETWORK');
@@ -829,7 +830,7 @@ const scorePill = (score) => {
 // ============ التوجيه ============
 function go(path) { if (location.hash !== '#' + path) location.hash = path; else render(); }
 function parseRoute() {
-  const h = location.hash.replace(/^#/, '') || (isStaffAdmin() ? '/dash' : '/agenda');
+  const h = location.hash.replace(/^#/, '') || (APP.config && APP.config.role === 'viewer' ? '/overview' : isStaffAdmin() ? '/dash' : '/agenda');
   const [path, qs] = h.split('?');
   const params = {};
   new URLSearchParams(qs || '').forEach((v, k) => { params[k] = v; });
@@ -840,6 +841,9 @@ const isStaffAdmin = () => APP.config && (APP.config.role === 'director' || APP.
 
 function render() {
   const { path, params } = parseRoute();
+  if (APP.locked && Lock.get()) { viewLock(); return; }
+  APP.locked = false;
+  if (path === '/guide') { APP.route = '/guide'; viewGuide(); window.scrollTo(0, 0); return; }
   if (path === '/parent' || (!APP.config && Parent.list().length && !location.hash.startsWith('#join='))) {
     viewParent();
     const c = Parent.list()[clamp(num(APP.ui.pIdx), 0, 99)];
@@ -847,12 +851,19 @@ function render() {
     return;
   }
   if (!APP.config) return viewActivate();
+  if (APP.config.role === 'viewer') {
+    APP.route = path === '/account' ? '/account' : '/overview';
+    document.documentElement.classList.toggle('wide', APP.route === '/overview');
+    (APP.route === '/account' ? viewAccount : viewOverview)(params);
+    window.scrollTo(0, 0);
+    return;
+  }
   APP.route = path;
   document.documentElement.classList.toggle('wide', ['/admin', '/dash', '/reports', '/exams', '/settings'].includes(path));
   const views = {
     '/agenda': viewAgenda, '/recite': viewRecite, '/nextday': viewNextDay, '/students': viewStudents,
     '/student': viewStudent, '/sync': viewSync, '/admin': viewAdmin,
-    '/dash': viewDash, '/reports': viewReports, '/exams': viewExams, '/settings': viewSettings
+    '/dash': viewDash, '/reports': viewReports, '/exams': viewExams, '/settings': viewSettings, '/account': viewAccount
   };
   if (path === '/agenda' && APP.config.role === 'supervisor') { go('/dash'); return; }
   (views[path] || viewAgenda)(params);
@@ -873,9 +884,13 @@ function header(title, sub, opts = {}) {
     (opts.noSync ? '' : '<span id="syncChip">' + syncChip() + '</span>') + '</div>' + (opts.extra || '') + '</header>';
 }
 function nav(active) {
-  const draftN = draftsPending().length;
+  const draftN = APP.config.role === 'viewer' ? 0 : draftsPending().length;
   const role = APP.config.role;
   let items;
+  if (role === 'viewer') {
+    items = [['/overview', 'الاطلاع', ICON.dash, 0], ['/account', 'الحساب', ICON.admin, 0]];
+    return '<nav class="nav" aria-label="التنقل الرئيسي"><div class="nav-in">' + items.map(([p, l, ic]) => '<a href="#' + p + '" class="' + (active === p ? 'on' : '') + '"' + (active === p ? ' aria-current="page"' : '') + '>' + ic + l + '</a>').join('') + '</div></nav>';
+  }
   if (role === 'sheikh') items = [['/agenda', 'الأجندة', ICON.cal, draftN], ['/students', 'الطلاب', ICON.users, 0]];
   else {
     items = [['/dash', 'اللوحة', ICON.dash, 0]];
@@ -883,6 +898,7 @@ function nav(active) {
     items.push(['/reports', 'التقارير', ICON.report, 0], ['/exams', 'الاختبارات', ICON.exam, 0], ['/admin', 'الإدارة', ICON.admin, 0]);
   }
   items.push(['/sync', 'المزامنة', ICON.sync, Sync.pendingCount()]);
+  if (role === 'sheikh') items.push(['/account', 'الحساب', ICON.admin, 0]);
   return '<nav class="nav" aria-label="التنقل الرئيسي"><div class="nav-in">' + items.map(([p, l, ic, b]) =>
     '<a href="#' + p + '" class="' + (active === p ? 'on' : '') + '"' + (active === p ? ' aria-current="page"' : '') + '>' + ic + l + (b ? '<span class="badge">' + b + '</span>' : '') + '</a>').join('') + '</div></nav>';
 }
@@ -981,14 +997,23 @@ async function activate(url, token, name) {
   try {
     const cfg = { url, token };
     const p = await Api.call('ping', {}, cfg);
-    if (p.role === 'student') { say('هذا رابط ولي أمر، وصفحته ستتوفر لاحقاً.', true); if (btn) btn.disabled = false; return; }
+    if (p.role === 'student') { say('هذا رابط ولي أمر، افتحه كما وصلك.', true); if (btn) btn.disabled = false; return; }
+    let pw = '';
+    if (p.passRequired && !p.skValid) {
+      say('هذا الحساب محمي بكلمة مرور.');
+      const r = await askPassword({ cfg, title: 'كلمة المرور', sub: 'أدخل كلمة مرور حسابك' + (name ? ' (' + name + ')' : '') + ' لإكمال الدخول.' });
+      if (!r) { say('أُلغي الدخول.', true); if (btn) btn.disabled = false; return; }
+      cfg.sk = r.sk; pw = r.pw;
+    }
+    if (p.role === 'viewer') { await activateViewer(cfg, p, name, pw); return; }
     if (APP.config && Sync.pendingCount()) {
       const ok = await confirmBox('تبديل الحساب', 'توجد تسميعات لم تُرسل بعد على هذا الجهاز وستُحذف إذا فُعّل حساب آخر. هل تريد المتابعة؟', 'نعم، تبديل الحساب', true);
       if (!ok) { if (btn) btn.disabled = false; say(''); return; }
     }
     await Store.wipe();
-    APP.config = Object.assign(cfg, { role: p.role, staffId: p.staffId || null, name: name || '', section: p.settings.section, batch: p.settings.batch });
+    APP.config = Object.assign(cfg, { role: p.role, staffId: p.staffId || null, name: name || '', section: p.settings.section, batch: p.settings.batch, passRequired: !!p.passRequired, passDefault: !!p.passDefault });
     await Store.setMeta('config', APP.config);
+    if (pw) await Lock.set(pw);
     await Store.setMeta('deviceId', APP.deviceId);
     say('تم التحقق. جارٍ تنزيل بيانات الحلقة…');
     await Sync.run({ throwErrors: true });
@@ -1426,7 +1451,7 @@ function viewSync() {
     return ({ Staff: 'شيخ: ', Halaqat: 'حلقة: ', Students: 'طالب: ', Exams: 'اختبار', Waitlist: 'انتظار: ' }[o.t] || '') + (r.name || r.title || '');
   };
   const s = Q.settings(), c = APP.config;
-  const roleName = { director: 'المدير', supervisor: 'مشرف', sheikh: 'شيخ / معلمة' }[c.role] || c.role;
+  const roleName = roleLabelOf(c.role);
   mount(header('المزامنة', (s.section === 'girls' ? 'قسم البنات' : 'قسم البنين') + ' · ' + (s.batch || '')) + '<main class="pg">' + installCard() +
     (!navigator.onLine ? '<div class="banner warn">' + ICON.wifiOff + '<div><div>لا يوجد اتصال بالإنترنت</div><div style="font-weight:400">التسميع محفوظ على جهازك، وسيُرسَل تلقائياً عند عودة الاتصال.</div></div></div>' : '') +
     (Sync.lastError && navigator.onLine ? '<div class="banner bad">' + esc(apiMsg(Sync.lastError)) + '</div>' : '') +
@@ -1436,6 +1461,7 @@ function viewSync() {
     (failed.length ? '<div class="card" style="border:1px solid #F3B4AE"><span class="h2" style="color:var(--bad)">رفضها الخادم (' + failed.length + ')</span>' + failed.map((o) => '<div class="between small"><span>' + esc(nameOf(o)) + '</span><span class="pill t-bad">' + esc(apiMsg(o.error)) + '</span></div>').join('') + '<button class="btn sec sm" data-act="retryFailed">إعادة المحاولة</button></div>' : '') +
     '<button class="btn block" data-act="syncNow" style="min-height:52px"' + (Sync.running ? ' disabled' : '') + '>' + ICON.sync + (Sync.running ? 'جارٍ المزامنة…' : 'مزامنة الآن') + '</button>' +
     '<div class="card" style="gap:0"><span class="h2" style="margin-bottom:4px">الحساب</span><div class="kv"><span>الاسم</span><b>' + esc(c.name || roleName) + '</b></div><div class="kv"><span>الصلاحية</span><b>' + roleName + '</b></div><div class="kv"><span>المركز</span><b style="font-size:13px">' + esc(s.centerName || '') + '</b></div></div>' +
+    '<button class="btn sec block" data-act="goAccount">' + ICON.admin + 'الحساب: كلمة المرور والإشعارات والدليل</button>' +
     '<button class="btn danger block" data-act="logout">تسجيل الخروج من هذا الجهاز</button>' +
     '</main>' + nav('/sync'));
 }
@@ -1454,14 +1480,14 @@ function viewAdmin(p) {
   mount(header('الإدارة', (Q.settings().section === 'girls' ? 'قسم البنات' : 'قسم البنين') + ' · ' + (Q.settings().batch || '')) +
     '<main class="pg">' + tabs + (!canEdit ? '<div class="banner info">صلاحية المشرف: عرض فقط.</div>' : '') + body + '</main>' + nav('/admin'));
 }
-const roleLabel = (r) => (r === 'supervisor' ? 'مشرف' : 'شيخ / معلمة');
+const roleLabel = (r) => (r === 'supervisor' ? 'مشرف' : r === 'viewer' ? 'مشرف عام (اطلاع)' : 'شيخ / معلمة');
 function adminStaff(canEdit) {
   const list = Store.all('Staff').sort((a, b) => String(a.name).localeCompare(String(b.name), 'ar'));
   const hc = (id) => Store.all('Halaqat').filter((h) => h.sheikhId === id).length;
   const st = APP.ui.syncStatus || {};
   return (canEdit ? '<div class="row" style="gap:8px"><button class="btn grow" data-act="staffNew">' + ICON.plus + 'إضافة شيخ أو مشرف</button><button class="btn sec" data-act="syncStatus">آخر مزامنة</button></div>' : '') +
     (list.length ? '<div class="card scroll-x"><table class="tbl"><thead><tr><th>الاسم</th><th>الصلاحية</th><th>الحلقات</th><th>آخر مزامنة</th><th></th></tr></thead><tbody>' + list.map((s) =>
-      '<tr><td><b>' + esc(s.name) + '</b>' + (String(s.active) === '0' ? ' <span class="pill t-bad">موقوف</span>' : '') + '<div class="small mono">' + esc(s.phone || '') + '</div></td><td>' + roleLabel(s.role) + '</td><td>' + (s.role === 'supervisor' ? '—' : hc(s.id)) + '</td><td class="small">' + (st[s.id] ? timeLabel(st[s.id]) : st[s.id] === null ? 'لم يزامن' : '—') + '</td><td>' +
+      '<tr><td><b>' + esc(s.name) + '</b>' + (String(s.active) === '0' ? ' <span class="pill t-bad">موقوف</span>' : '') + (num(s.hasPass) ? ' <span class="pill t-ok" title="له كلمة مرور">🔒</span>' : '') + '<div class="small mono">' + esc(s.phone || '') + '</div></td><td>' + roleLabel(s.role) + '</td><td>' + (s.role === 'supervisor' || s.role === 'viewer' ? '—' : hc(s.id)) + '</td><td class="small">' + (st[s.id] ? timeLabel(st[s.id]) : st[s.id] === null ? 'لم يزامن' : '—') + '</td><td>' +
       (canEdit ? '<div class="row" style="gap:6px;justify-content:flex-end"><button class="btn sm" data-act="issueLink" data-id="' + esc(s.id) + '">رابط التفعيل</button><button class="btn sec sm" data-act="staffEdit" data-id="' + esc(s.id) + '">تعديل</button></div>' : '') + '</td></tr>').join('') + '</tbody></table></div>'
       : '<div class="card empty">لا يوجد مشايخ بعد. ابدأ بإضافة الشيخ، ثم الحلقة، ثم الطلاب.</div>');
 }
@@ -1480,7 +1506,7 @@ function adminStudents(canEdit) {
   return (canEdit ? '<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn grow" data-act="stuNew">' + ICON.plus + 'إضافة طالب</button><button class="btn sec grow" data-act="stuImport">استيراد من ملف CSV</button><button class="btn sec grow" data-act="parentLinks">روابط أولياء الأمور</button></div>' : '') +
     '<select class="inp" data-ch="adHal" aria-label="تصفية بالحلقة"><option value="">كل الحلقات (' + Store.all('Students').filter((s) => s.status !== 'left').length + ')</option>' + Q.halaqat().map((h) => '<option value="' + esc(h.id) + '"' + (h.id === hf ? ' selected' : '') + '>' + esc(h.name) + '</option>').join('') + '</select>' +
     (list.length ? '<div class="card scroll-x"><table class="tbl"><thead><tr><th>الطالب</th><th>الحلقة</th><th>المرحلة</th><th>ولي الأمر</th><th></th></tr></thead><tbody>' + list.map((s) =>
-      '<tr><td><b>' + esc(s.name) + '</b>' + (Q.siblings(s).length ? ' <span class="pill t-info">له شقيق</span>' : '') + (num(s.hasAccess) ? ' <span class="pill t-ok" title="صدر رابط لولي الأمر">رابط ✓</span>' : '') + '</td><td>' + esc((Q.halaqa(s.halaqaId) || {}).name || '—') + '</td><td class="small">' + esc(stageById(s.stageId).name) + '</td><td class="small">' + esc(s.guardianName || '') + '<div class="mono">' + esc(s.guardianPhone || '') + '</div></td><td>' +
+      '<tr><td><b>' + esc(s.name) + '</b>' + (Q.siblings(s).length ? ' <span class="pill t-info">له شقيق</span>' : '') + (num(s.hasAccess) ? ' <span class="pill t-ok" title="صدر رابط لولي الأمر">رابط ✓</span>' : '') + (num(s.hasParentPass) ? ' <span class="pill t-info" title="صفحة ولي الأمر محمية بكلمة مرور">🔒</span>' : '') + '</td><td>' + esc((Q.halaqa(s.halaqaId) || {}).name || '—') + '</td><td class="small">' + esc(stageById(s.stageId).name) + '</td><td class="small">' + esc(s.guardianName || '') + '<div class="mono">' + esc(s.guardianPhone || '') + '</div></td><td>' +
       (canEdit ? '<div class="row" style="gap:6px;justify-content:flex-end">' + ((Store.meta.parentLinks || {})[s.id] && num(s.hasAccess) ? '<button class="btn sec sm" data-act="showLinks" data-id="' + esc(s.id) + '">رابط ولي الأمر</button>' : '') + '<button class="btn sec sm" data-act="stuEdit" data-id="' + esc(s.id) + '">تعديل / نقل</button></div>' : '') + '</td></tr>').join('') + '</tbody></table></div>'
       : '<div class="card empty">لا يوجد طلاب.</div>');
 }
@@ -1491,7 +1517,8 @@ function staffForm(s = {}) {
   modal('<div class="h1">' + (s.id ? 'تعديل' : 'إضافة شيخ أو مشرف') + '</div><form id="mf" class="card" style="box-shadow:none;padding:0">' +
     '<label class="fld">الاسم<input class="inp" name="name" required maxlength="80" value="' + esc(s.name || '') + '"></label>' +
     '<label class="fld">رقم الجوال<input class="inp" name="phone" inputmode="tel" maxlength="20" value="' + esc(s.phone || '') + '"></label>' +
-    '<label class="fld">الصلاحية<select class="inp" name="role">' + opt('sheikh', 'شيخ / معلمة (تسجيل التسميع)', s.role) + opt('supervisor', 'مشرف (رصد الاختبارات)', s.role) + '</select></label>' +
+    '<label class="fld">الصلاحية<select class="inp" name="role">' + opt('sheikh', 'شيخ / معلمة (تسجيل التسميع)', s.role) + opt('supervisor', 'مشرف (رصد الاختبارات)', s.role) + opt('viewer', 'مشرف عام (اطلاع على ملخص القسم فقط)', s.role) + '</select></label>' +
+    (s.id && num(s.hasPass) ? '<button type="button" class="btn danger sm" data-act="resetPw" data-id="' + esc(s.id) + '" data-k="staffId">إزالة كلمة المرور (عند نسيانها)</button>' : '') +
     (s.id ? '<label class="fld">الحالة<select class="inp" name="active">' + opt('1', 'نشط', String(s.active) === '0' ? '0' : '1') + opt('0', 'موقوف (يُبطل رمزه فوراً)', String(s.active) === '0' ? '0' : '1') + '</select></label>' : '') +
     '<div class="row"><button class="btn grow" type="submit">حفظ</button><button class="btn sec" type="button" data-act="closeModal">إلغاء</button></div></form>', (m) => {
     m.querySelector('#mf').onsubmit = async (ev) => {
@@ -1502,7 +1529,7 @@ function staffForm(s = {}) {
   });
 }
 function halaqaForm(h = {}) {
-  const sheikhs = Store.all('Staff').filter((s) => s.role !== 'supervisor');
+  const sheikhs = Store.all('Staff').filter((s) => s.role !== 'supervisor' && s.role !== 'viewer');
   if (!sheikhs.length) { toast('أضف شيخاً أولاً'); return; }
   modal('<div class="h1">' + (h.id ? 'تعديل الحلقة' : 'إضافة حلقة') + '</div><form id="mf" class="card" style="box-shadow:none;padding:0">' +
     '<label class="fld">اسم الحلقة<input class="inp" name="name" required maxlength="80" value="' + esc(h.name || '') + '"></label>' +
@@ -1529,6 +1556,7 @@ function studentForm(s = {}) {
     '<div class="grid2"><label class="fld">اسم ولي الأمر<input class="inp" name="guardianName" maxlength="80" value="' + esc(s.guardianName || '') + '"></label>' +
     '<label class="fld">هاتف ولي الأمر<input class="inp" name="guardianPhone" inputmode="tel" maxlength="20" value="' + esc(s.guardianPhone || '') + '"></label></div>' +
     '<label class="fld">المستوى والمرحلة<select class="inp" name="stageId">' + stageOpts(s.stageId || 'naba') + '</select></label>' +
+    (s.id && num(s.hasParentPass) ? '<button type="button" class="btn danger sm" data-act="resetPw" data-id="' + esc(s.id) + '" data-k="studentId">إزالة كلمة مرور ولي الأمر (عند نسيانها)</button>' : '') +
     (s.id ? '<label class="fld">الحالة<select class="inp" name="status">' + opt('active', 'منتظم', s.status || 'active') + opt('left', 'انسحب من المركز', s.status) + '</select></label><div class="small">نقل الطالب لحلقة أخرى ينقل معه كامل سجلاته.</div>' : '') +
     '<div class="row"><button class="btn grow" type="submit">حفظ</button><button class="btn sec" type="button" data-act="closeModal">إلغاء</button></div></form>', (m) => {
     m.querySelector('#mf').onsubmit = async (ev) => {
@@ -1776,7 +1804,7 @@ function viewDash() {
   const errTotal = Object.values(err).reduce((a, b) => a + b, 0);
   const kpi = (label, big, sub, bar) => '<div class="card" style="gap:6px"><span class="sub">' + label + '</span><span style="font-size:30px;font-weight:700;color:var(--navy)">' + big + '</span>' + (bar || '') + '<span class="small">' + sub + '</span></div>';
   mount(header('لوحة المدير', (Q.settings().section === 'girls' ? 'قسم البنات' : 'قسم البنين') + ' · ' + (Q.settings().batch || '')) +
-    '<main class="pg">' + installCard() + '<div class="between" style="flex-wrap:wrap"><div><div class="h1">' + esc(r.label) + '</div><div class="sub">آخر تحديث: ' + timeLabel(Store.meta.lastPullAt) + '</div></div>' + rangeBar() + '</div>' +
+    '<main class="pg">' + installCard() + (isDirector() && APP.config.passDefault ? '<button class="banner warn" style="width:100%;cursor:pointer;border:1px solid #F2C94C" data-act="goAccount"><span class="grow" style="text-align:start">تستخدم كلمة مرور المدير الافتراضية. اضغط هنا لتغييرها.</span></button>' : '') + '<div class="between" style="flex-wrap:wrap"><div><div class="h1">' + esc(r.label) + '</div><div class="sub">آخر تحديث: ' + timeLabel(Store.meta.lastPullAt) + '</div></div>' + rangeBar() + '</div>' +
     '<div class="kpis">' +
     kpi('المعدل العام للقسم', avg === null ? '—' : avg + '%', 'الهدف ' + goal + '%' + (avg !== null ? (avg >= goal ? ' · <b style="color:var(--ok)">محقق</b>' : ' · <b style="color:var(--bad)">أقل بـ ' + (goal - avg) + '</b>') : ''), '<div class="bar" style="position:relative;overflow:visible"><i style="width:' + (avg || 0) + '%"></i><span style="position:absolute;top:-4px;inset-inline-start:' + goal + '%;width:2px;height:16px;background:var(--gold)"></span></div>') +
     kpi('تسميع ' + (ref === todayISO() ? 'اليوم' : dayLabel(ref)), doneToday + ' <span style="font-size:15px;color:var(--muted);font-weight:500">من ' + fmtNum(studs.length) + '</span>', startedHal + ' حلقة من ' + hs.length + ' بدأت التسجيل', '<div class="bar"><i style="width:' + (pct(doneToday, studs.length) || 0) + '%"></i></div>') +
@@ -2036,7 +2064,7 @@ async function parentRefresh(i) {
   if (!c || !navigator.onLine) return;
   APP.ui.pLoading = true;
   try {
-    const d = await Api.call('studentView', {}, { url: c.url, token: c.token });
+    const d = await Api.call('studentView', {}, { url: c.url, token: c.token, sk: c.sk || undefined });
     c.data = d; c.name = d.student.name; c.at = Date.now(); c.error = null;
   } catch (e) { c.error = e.code || 'NETWORK'; }
   APP.ui.pLoading = false;
@@ -2054,7 +2082,9 @@ function viewParent() {
   const girl = d && d.settings && d.settings.section === 'girls';
   const tabs = l.length > 1 ? '<div class="tabs" style="padding:0 16px">' + l.map((x, k) => '<button class="seg pillish ' + (k === i ? 'on' : '') + '" data-act="pSel" data-v="' + k + '" style="' + (k === i ? '' : 'background:rgba(255,255,255,.12);color:#fff;border-color:transparent') + '">' + esc(x.name || 'ابن ' + (k + 1)) + '</button>').join('') + '</div>' : '';
   let body = '';
-  if (!d) {
+  if (c.error === 'PASSWORD_REQUIRED') {
+    body = '<section class="card" style="align-items:center;text-align:center"><span class="h2">🔒 الصفحة محمية بكلمة مرور</span><span class="sub">أدخل كلمة المرور التي وضعتها لصفحة ' + esc(c.name || 'ابنك') + '.</span><button class="btn block" data-act="pUnlock">إدخال كلمة المرور</button><button class="btn sec block" data-act="forgotPw">نسيت كلمة المرور؟</button></section>';
+  } else if (!d) {
     body = c.error ? '<div class="banner bad">' + esc(c.error === 'UNAUTHORIZED' ? 'هذا الرابط لم يعد صالحاً. اطلب رابطاً جديداً من المركز.' : apiMsg(c.error)) + '</div>' : '<div class="card empty">' + (navigator.onLine ? 'جارٍ تحميل البيانات…' : 'لا يوجد اتصال بالإنترنت. افتح الصفحة عند توفر الاتصال.') + '</div>';
   } else {
     const st = d.student, pol = (d.settings || {}).absentPolicy || 'exclude';
@@ -2095,6 +2125,12 @@ function viewParent() {
       '<div class="small" style="text-align:center">آخر تحديث: ' + timeLabel(c.at) + ' · هذه الصفحة للاطلاع فقط</div>' +
       '<div class="row" style="gap:8px"><button class="btn sec grow" data-act="pRefresh"' + (APP.ui.pLoading ? ' disabled' : '') + '>' + ICON.sync + 'تحديث</button>' + (l.length > 1 ? '<button class="btn sec" data-act="pRemove" data-v="' + i + '">إزالة</button>' : '') + '</div>';
     if (ENV.standalone()) body += '<button class="btn sec block" data-act="pAddChild">' + ICON.plus + 'إضافة ' + (girl ? 'ابنة' : 'ابن') + ' آخر (لصق رابطه)</button>';
+    const ps = Push.state();
+    body += '<section class="card"><span class="h2">الحماية والإشعارات</span>' +
+      '<div class="kv"><span>كلمة مرور الصفحة</span>' + (st.hasPass ? '<span class="pill t-ok">مفعّلة 🔒</span>' : '<span class="pill t-mute">غير مفعّلة</span>') + '</div>' +
+      '<button class="btn sec block" data-act="pSetPw">' + (st.hasPass ? 'تغيير كلمة المرور' : 'تعيين كلمة مرور للصفحة') + '</button>' +
+      '<div class="kv"><span>إشعارات النتيجة وواجب الغد</span>' + (ps.on ? '<span class="pill t-ok">مفعّلة</span>' : '<span class="pill t-mute">غير مفعّلة</span>') + '</div>' + pushControls() + '</section>' +
+      '<button class="btn sec block" data-act="pGuide">طريقة الاستخدام</button>';
   }
   const st = d && d.student;
   const sub = st ? [st.halaqaName, st.sheikhName, st.stageId ? stageById(st.stageId).name : ''].filter(Boolean).join(' · ') : '';
@@ -2219,6 +2255,429 @@ function printCards(ids) {
   printDoc('بطاقات أولياء الأمور (' + ids.length + ')', '<div class="pcards">' + cards + '</div>', 'cards');
 }
 
+// ============ الاطلاع العام (المشرف العام): ملخص القسمين معاً ============
+const secName = (s) => (s === 'girls' ? 'قسم البنات' : 'قسم البنين');
+function ovRange() {
+  const r = getRange();
+  return r.kind === 'all' ? { from: '2000-01-01', to: todayISO(), label: r.label, kind: r.kind } : r;
+}
+async function ovLoad(force) {
+  const r = ovRange(), secs = APP.config.sections;
+  const cache = Object.assign({}, Store.meta.ov || {});
+  APP.ui.ovLoading = true; APP.ui.ovErr = {};
+  if (APP.route === '/overview') viewOverview();
+  await Promise.all(secs.map(async (sec) => {
+    const k = sec.url + '|' + r.from + '|' + r.to;
+    if (!force && cache[k] && Date.now() - cache[k].at < 120000) return;
+    try {
+      const d = await Api.call('summary', { from: r.from, to: r.to }, sec);
+      cache[k] = { at: Date.now(), d };
+      if (d.section && d.section !== sec.section) sec.section = d.section;
+    } catch (e) {
+      if (e.code === 'PASSWORD_REQUIRED' && await reauth(sec, secName(sec.section))) { try { cache[k] = { at: Date.now(), d: await Api.call('summary', { from: r.from, to: r.to }, sec) }; return; } catch (e2) { e = e2; } }
+      APP.ui.ovErr[sec.url] = e.code || 'NETWORK';
+    }
+  }));
+  // تُحفظ آخر النتائج فقط (لكل قسم ونطاق)
+  const keep = {}; Object.keys(cache).sort((a, b) => cache[b].at - cache[a].at).slice(0, 12).forEach((k) => { keep[k] = cache[k]; });
+  await Store.setMeta('ov', keep);
+  APP.ui.ovLoading = false; APP.ui.ovAt = Date.now();
+  if (APP.route === '/overview') viewOverview();
+}
+function viewOverview() {
+  if (!APP.config || APP.config.role !== 'viewer') { go('/agenda'); return; }
+  APP.route = '/overview';
+  document.documentElement.classList.add('wide');
+  const r = ovRange(), secs = APP.config.sections, cache = Store.meta.ov || {};
+  const data = secs.map((sec) => ({ sec, c: cache[sec.url + '|' + r.from + '|' + r.to], err: (APP.ui.ovErr || {})[sec.url] }));
+  const ds = data.filter((x) => x.c).map((x) => x.c.d);
+  // الإجمالي: المعدل موزون بعدد الطلاب، والحضور من الأعداد الفعلية
+  const T = { students: 0, halaqat: 0, wsum: 0, wn: 0, pres: 0, abs: 0, done: 0 };
+  ds.forEach((d) => { const t = d.totals; T.students += t.students; T.halaqat += t.halaqat; T.pres += t.present; T.abs += t.absent; T.done += t.doneRef; if (t.avg !== null) { T.wsum += t.avg * t.students; T.wn += t.students; } });
+  const avg = T.wn ? Math.round(T.wsum / T.wn) : null, att = pct(T.pres, T.pres + T.abs);
+  const goal = ds.length ? ds[0].targetGoal : 95;
+  const sel = APP.ui.ovSec && secs.some((s) => s.url === APP.ui.ovSec) ? APP.ui.ovSec : secs[0].url;
+  const cur = data.find((x) => x.sec.url === sel);
+  const box = (l, v, sub) => '<div class="card" style="gap:4px"><span class="sub">' + l + '</span><span style="font-size:28px;font-weight:700;color:var(--navy)">' + v + '</span>' + (sub ? '<span class="small">' + sub + '</span>' : '') + '</div>';
+  const secCard = (x) => {
+    if (!x.c) return '<section class="card"><span class="h2">' + secName(x.sec.section) + '</span>' + (x.err ? '<div class="banner bad">' + esc(apiMsg(x.err)) + '</div>' : '<div class="empty">جارٍ التحميل…</div>') + '</section>';
+    const d = x.c.d, t = d.totals, a = d.alerts;
+    const al = [];
+    if (a.noSync.length) al.push(['bad', a.noSync.length + ' حلقة لم تزامن منذ يومين: ' + a.noSync.slice(0, 3).join('، ') + (a.noSync.length > 3 ? '…' : '')]);
+    if (a.abs3.length) al.push(['warn', a.abs3.length + ' طلاب غابوا 3 أيام متتالية']);
+    if (a.low) al.push(['warn', a.low + ' طالباً معدلهم أقل من 75%']);
+    if (a.drafts) al.push(['info', a.drafts + ' واجباً لم يعتمده المشايخ']);
+    if (a.noToken) al.push(['info', a.noToken + ' حلقة لم يُفعَّل حساب شيخها']);
+    return '<section class="card" style="flex:1 1 320px;min-width:0;cursor:pointer;border:2px solid ' + (x.sec.url === sel ? 'var(--sky)' : 'transparent') + '" data-act="ovSec" data-v="' + esc(x.sec.url) + '">' +
+      '<div class="between"><span class="h2">' + secName(d.section) + '</span><span class="small">' + esc(d.batch || '') + (d.status === 'archived' ? ' · مؤرشفة' : '') + '</span></div>' +
+      '<div class="between"><span style="font-size:30px;font-weight:700;color:var(--navy)">' + (t.avg === null ? '—' : t.avg + '%') + '</span><span class="sub">الحضور ' + (t.att === null ? '—' : t.att + '%') + '</span></div>' +
+      '<div class="bar" style="position:relative;overflow:visible"><i style="width:' + (t.avg || 0) + '%"></i><span style="position:absolute;top:-4px;inset-inline-start:' + d.targetGoal + '%;width:2px;height:16px;background:var(--gold)"></span></div>' +
+      '<div class="grid3">' + [['الطلاب', fmtNum(t.students)], ['الحلقات', t.halaqat], ['سُمِّع ' + (d.ref === todayISO() ? 'اليوم' : 'آخر يوم'), t.doneRef]].map(([l, v]) => '<div class="slot" style="align-items:center"><span class="small">' + l + '</span><b style="font-size:16px">' + v + '</b></div>').join('') + '</div>' +
+      (al.length ? al.map((z) => '<div class="banner ' + z[0] + '" style="font-weight:400;padding:6px 10px">' + esc(z[1]) + '</div>').join('') : '<div class="small" style="color:var(--ok)">لا توجد تنبيهات ✓</div>') +
+      (x.err ? '<div class="small" style="color:var(--warn)">تعذر التحديث، والمعروض آخر بيانات: ' + timeLabel(x.c.at) + '</div>' : '<div class="small">آخر تحديث: ' + timeLabel(x.c.at) + '</div>') + '</section>';
+  };
+  let detail = '';
+  if (cur && cur.c) {
+    const d = cur.c.d, now = Date.now(), DAY = 86400000;
+    const hs = d.halaqat.slice().sort((a, b) => num(b.avg, -1) - num(a.avg, -1));
+    detail = '<section class="card"><div class="between"><span class="h2">حلقات ' + secName(d.section) + ' (' + hs.length + ')</span><span class="small">الخط الذهبي: الهدف ' + d.targetGoal + '%</span></div>' +
+      hbars(hs.map((h) => ({ label: h.name, value: h.avg })), d.targetGoal) +
+      '<div class="scroll-x"><table class="tbl"><thead><tr><th>الحلقة</th><th>الشيخ</th><th>الطلاب</th><th>المعدل</th><th>الحضور</th><th>سُمِّع</th><th>آخر مزامنة</th></tr></thead><tbody>' +
+      hs.map((h) => '<tr><td><b>' + esc(h.name) + '</b><div class="small">' + esc(PERIODS[h.period] || '') + '</div></td><td>' + esc(h.sheikh) + '</td><td>' + h.students + '</td><td>' + scorePill(h.avg) + '</td><td>' + (h.att === null ? '—' : h.att + '%') + '</td><td>' + h.done + ' / ' + h.students + '</td><td class="small">' +
+        (!h.hasToken ? '<span class="pill t-mute">غير مفعّل</span>' : !h.lastSync ? '<span class="pill t-bad">أبداً</span>' : now - h.lastSync > 2 * DAY ? '<span class="pill t-bad">' + timeLabel(h.lastSync) + '</span>' : timeLabel(h.lastSync)) + '</td></tr>').join('') + '</tbody></table></div></section>' +
+      '<div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-start">' +
+      '<div class="card" style="flex:1 1 320px"><span class="h2">المتميزون</span>' + (d.top.length ? d.top.map((o, i) => '<div class="kv"><span>' + (i + 1) + '. ' + esc(o.name) + ' <span class="small">· ' + esc(o.halaqa) + '</span></span>' + scorePill(o.avg) + '</div>').join('') : '<div class="small">لا توجد بيانات كافية (3 أيام حضور على الأقل).</div>') + '</div>' +
+      '<div class="card" style="flex:1 1 320px"><span class="h2">يحتاجون متابعة (أقل من 75%)</span>' + (d.weak.length ? d.weak.map((o) => '<div class="kv"><span>' + esc(o.name) + ' <span class="small">· ' + esc(o.halaqa) + '</span></span>' + scorePill(o.avg) + '</div>').join('') : '<div class="small">لا يوجد ✓</div>') +
+      (d.alerts.abs3.length ? '<div class="small" style="margin-top:6px">غياب 3 أيام متتالية: ' + esc(d.alerts.abs3.slice(0, 10).join('، ')) + '</div>' : '') + '</div></div>' +
+      '<div class="card"><span class="h2">الاختبارات في هذا النطاق</span><div class="sub">' + (d.exams.n ? d.exams.n + ' اختباراً بمتوسط ' + d.exams.avg + ' من 100' : 'لا توجد اختبارات مرصودة.') + '</div></div>';
+  }
+  mount(header('الاطلاع العام', secs.map((s) => secName(s.section)).join(' و'), { noSync: true }) + '<main class="pg">' + installCard() +
+    '<div class="between" style="flex-wrap:wrap"><div><div class="h1">' + esc(r.label) + '</div><div class="sub">' + (APP.ui.ovLoading ? 'جارٍ التحديث…' : 'للاطلاع فقط') + '</div></div>' + rangeBar() + '</div>' +
+    '<div class="kpis">' + box('إجمالي الطلاب', fmtNum(T.students), T.halaqat + ' حلقة في ' + ds.length + (ds.length === 1 ? ' قسم' : ' أقسام')) +
+    box('المعدل العام', avg === null ? '—' : avg + '%', 'الهدف ' + goal + '%' + (avg !== null ? (avg >= goal ? ' · <b style="color:var(--ok)">محقق</b>' : ' · <b style="color:var(--bad)">أقل بـ ' + (goal - avg) + '</b>') : '')) +
+    box('الحضور', att === null ? '—' : att + '%', 'غياب بدون عذر: ' + T.abs) +
+    box('تسميع آخر يوم دوام', T.done, 'من ' + fmtNum(T.students) + ' طالباً') + '</div>' +
+    '<div class="row" style="gap:14px;flex-wrap:wrap;align-items:stretch">' + data.map(secCard).join('') + '</div>' +
+    detail +
+    '<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn sec grow" data-act="ovRefresh"' + (APP.ui.ovLoading ? ' disabled' : '') + '>' + ICON.sync + 'تحديث</button>' + (secs.length < 2 ? '<button class="btn sec grow" data-act="ovAddSec">' + ICON.plus + 'إضافة القسم الآخر</button>' : '') + '</div>' +
+    '</main>' + nav('/overview'));
+  const k = APP.ui.ovKey, nk = r.from + '|' + r.to;
+  if (!APP.ui.ovLoading && (k !== nk || !APP.ui.ovAt || Date.now() - APP.ui.ovAt > 120000)) { APP.ui.ovKey = nk; ovLoad(false); }
+}
+function ovAddSecModal() {
+  modal('<div class="h1">إضافة قسم</div><div class="sub" style="line-height:1.8">اطلب من مدير القسم الآخر رابط تفعيل بصلاحية «مشرف عام»، ثم الصقه هنا.</div>' +
+    '<button class="btn block" data-act="pasteJoin">لصق الرابط</button><input class="inp mono" id="ovBox" placeholder="https://…#join=…" autocomplete="off" autocapitalize="off"><div class="small" id="actMsg" role="status"></div><button class="btn sec block" data-act="closeModal">إلغاء</button>',
+    (m) => { const b = m.querySelector('#ovBox'); b.addEventListener('input', () => { const d = parseJoin(b.value); if (d) activate(d.u, d.t, d.n); }); });
+}
+// تفعيل حساب «مشرف عام»: يُضاف كل قسم برابطه دون مسح القسم الآخر
+async function activateViewer(cfg, p, name, pw) {
+  const sec = { url: cfg.url, token: cfg.token, sk: cfg.sk || '', section: p.settings.section, batch: p.settings.batch, centerName: p.settings.centerName };
+  if (APP.config && APP.config.role === 'viewer') {
+    const i = APP.config.sections.findIndex((s) => s.url === sec.url);
+    if (i >= 0) APP.config.sections[i] = sec; else APP.config.sections.push(sec);
+    if (pw) APP.config.passRequired = true;
+  } else {
+    if (APP.config && Sync.pendingCount() && !(await confirmBox('تبديل الحساب', 'توجد بيانات لم تُرسل بعد على هذا الجهاز وستُحذف. هل تريد المتابعة؟', 'نعم، تبديل الحساب', true))) return;
+    await Store.wipe();
+    APP.config = { role: 'viewer', name: name || '', sections: [sec], passRequired: !!p.passRequired };
+    await Store.setMeta('deviceId', APP.deviceId);
+  }
+  await saveStaffConfig();
+  if (pw) await Lock.set(pw);
+  APP.ui.ovAt = 0;
+  closeModal();
+  toast(APP.config.sections.length > 1 ? 'أُضيف ' + secName(sec.section) : 'تم التفعيل بنجاح');
+  history.replaceState(null, '', location.pathname + '#/overview');
+  render();
+}
+
+// ============ كلمات المرور وقفل التطبيق ============
+// الخادم يتحقق من كلمة المرور عند الدخول على جهاز جديد (ويعطي «جلسة»)، والجهاز يحفظ بصمة محلية
+// (PBKDF2) ليُقفل التطبيق ويفتحه دون إنترنت.
+const LOCK_AFTER_MS = 10 * 60 * 1000;
+const PARENT_LOCK_KEY = 'hbkh_parent_lock';
+const Lock = {
+  async derive(pw, salt) {
+    const enc = new TextEncoder();
+    const key = await crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: enc.encode(salt), iterations: 120000, hash: 'SHA-256' }, key, 256);
+    return btoa(String.fromCharCode.apply(null, new Uint8Array(bits)));
+  },
+  async make(pw) { const salt = Math.random().toString(36).slice(2) + Date.now().toString(36); return { salt, hash: await this.derive(pw, salt) }; },
+  async check(v, pw) { return !!v && (await this.derive(pw, v.salt)) === v.hash; },
+  // بصمة الجهاز الحالية: للموظفين في IndexedDB، ولأولياء الأمور في localStorage
+  get() {
+    if (APP.config) return Store.meta.lock || null;
+    try { return JSON.parse(localStorage.getItem(PARENT_LOCK_KEY) || 'null'); } catch (e) { return null; }
+  },
+  async set(pw) {
+    const v = pw ? await this.make(pw) : null;
+    if (APP.config) await Store.setMeta('lock', v);
+    else try { if (v) localStorage.setItem(PARENT_LOCK_KEY, JSON.stringify(v)); else localStorage.removeItem(PARENT_LOCK_KEY); } catch (e) { /* لا شيء */ }
+  }
+};
+
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') { APP.hiddenAt = Date.now(); return; }
+  if (APP.hiddenAt && Date.now() - APP.hiddenAt > LOCK_AFTER_MS && Lock.get() && !APP.locked) { APP.locked = true; closeModal(); render(); }
+});
+
+function viewLock() {
+  const parent = !APP.config;
+  const who = parent ? 'صفحة متابعة الأبناء' : (APP.config.name || roleLabelOf(APP.config.role));
+  document.documentElement.classList.remove('wide');
+  mount(header('التطبيق مقفل', who, { noSync: true }) +
+    '<main class="pg" style="padding-bottom:24px"><form class="card" id="lockForm" style="align-items:stretch"><div class="h2">أدخل كلمة المرور</div>' +
+    '<input class="inp" id="lockPw" type="password" autocomplete="current-password" required aria-label="كلمة المرور" style="font-size:22px!important;text-align:center;letter-spacing:4px">' +
+    '<button class="btn block" type="submit">فتح</button><div class="small" id="lockMsg" role="status"></div></form>' +
+    '<button class="btn sec block" data-act="forgotPw">نسيت كلمة المرور؟</button></main>');
+  const f = $('#lockForm');
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const msg = $('#lockMsg');
+    if (APP.lockWaitUntil && Date.now() < APP.lockWaitUntil) { msg.textContent = 'انتظر ' + Math.ceil((APP.lockWaitUntil - Date.now()) / 1000) + ' ثانية ثم أعد المحاولة.'; return; }
+    if (await Lock.check(Lock.get(), $('#lockPw').value)) {
+      APP.locked = false; APP.lockFails = 0; render();
+      if (APP.config && APP.config.role !== 'viewer' && navigator.onLine) Sync.run();
+      return;
+    }
+    APP.lockFails = (APP.lockFails || 0) + 1;
+    if (APP.lockFails >= 5) { APP.lockWaitUntil = Date.now() + 30000 * (APP.lockFails - 4); }
+    msg.style.color = 'var(--bad)'; msg.textContent = 'كلمة المرور غير صحيحة.';
+    $('#lockPw').value = ''; $('#lockPw').focus();
+  };
+  setTimeout(() => { const i = $('#lockPw'); if (i) i.focus(); }, 60);
+}
+
+function forgotPwModal() {
+  const role = APP.config ? APP.config.role : 'student';
+  const text = role === 'director'
+    ? 'من محرر Google Apps Script للقسم: اختر الدالة <b>resetDirectorPassword</b> واضغط <b>«تشغيل»</b>، فتعود كلمة المرور إلى الافتراضية. ثم سجّل الخروج هنا وادخل من جديد.'
+    : role === 'student'
+      ? 'تواصل مع إدارة المركز لإزالة كلمة مرور الصفحة، ثم أزل الصفحة من هذا الجهاز وافتح رابطك من جديد.'
+      : 'اطلب من مدير القسم إزالة كلمة مرورك من «الإدارة ← المشايخ والمشرفون»، ثم سجّل الخروج وافتح رابط التفعيل من جديد.';
+  modal('<div class="h1">نسيت كلمة المرور</div><div class="sub" style="line-height:1.9;font-size:14px">' + text + '</div>' +
+    '<div class="row"><button class="btn danger grow" data-act="' + (APP.config ? 'logout' : 'pForgetAll') + '">' + (APP.config ? 'تسجيل الخروج من هذا الجهاز' : 'إزالة الصفحة من هذا الجهاز') + '</button><button class="btn sec" data-act="closeModal">رجوع</button></div>');
+}
+
+// يطلب كلمة المرور ويتحقق منها على الخادم. يعيد {sk, pw} أو null عند الإلغاء
+function askPassword(opts) {
+  return new Promise((resolve) => {
+    modal('<div class="h1">' + esc(opts.title || 'كلمة المرور') + '</div>' + (opts.sub ? '<div class="sub" style="line-height:1.7">' + esc(opts.sub) + '</div>' : '') +
+      '<form id="apForm" style="display:flex;flex-direction:column;gap:10px"><input class="inp" id="apPw" type="password" autocomplete="current-password" required aria-label="كلمة المرور" style="font-size:20px!important;text-align:center;letter-spacing:3px">' +
+      '<div class="small" id="apMsg" role="status"></div><div class="row"><button class="btn grow" type="submit" id="apGo">دخول</button><button class="btn sec" type="button" id="apNo">إلغاء</button></div></form>', (m) => {
+      m.querySelector('#apNo').onclick = () => { closeModal(); resolve(null); };
+      m.querySelector('#apForm').onsubmit = async (ev) => {
+        ev.preventDefault();
+        const pw = m.querySelector('#apPw').value, msg = m.querySelector('#apMsg'), go = m.querySelector('#apGo');
+        go.disabled = true; msg.style.color = 'var(--muted)'; msg.textContent = 'جارٍ التحقق…';
+        try {
+          const r = await Api.call('login', { password: pw }, opts.cfg);
+          closeModal(); resolve({ sk: r.sk, pw });
+        } catch (e) {
+          go.disabled = false; msg.style.color = 'var(--bad)';
+          msg.textContent = e.code === 'BAD_PASSWORD' ? 'كلمة المرور غير صحيحة.' : apiMsg(e.code || 'NETWORK');
+          m.querySelector('#apPw').select();
+        }
+      };
+    });
+  });
+}
+
+// تغيير كلمة المرور على خادم واحد أو أكثر (المشرف العام يملك حساباً في كل قسم)
+function changePasswordModal(o) {
+  modal('<div class="h1">' + (o.hasPass ? 'تغيير كلمة المرور' : 'تعيين كلمة مرور') + '</div><div class="sub" style="line-height:1.7">' + esc(o.note || 'تُطلب عند فتح التطبيق، وبعد ترك الجهاز 10 دقائق، وعند الدخول من جهاز آخر.') + '</div>' +
+    '<form id="cpForm" style="display:flex;flex-direction:column;gap:10px">' +
+    (o.hasPass ? '<label class="fld">كلمة المرور الحالية<input class="inp" name="old" type="password" autocomplete="current-password" required></label>' : '') +
+    '<label class="fld">كلمة المرور الجديدة (4 أحرف أو أرقام على الأقل)<input class="inp" name="nw" type="password" autocomplete="new-password" minlength="4" maxlength="64"' + (o.allowRemove ? '' : ' required') + '></label>' +
+    '<label class="fld">تأكيد كلمة المرور الجديدة<input class="inp" name="nw2" type="password" autocomplete="new-password"></label>' +
+    '<div class="small" id="cpMsg" role="status"></div>' +
+    '<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn grow" type="submit">حفظ</button>' + (o.allowRemove && o.hasPass ? '<button class="btn danger" type="button" id="cpRemove">إزالة كلمة المرور</button>' : '') + '<button class="btn sec" type="button" data-act="closeModal">إلغاء</button></div></form>', (m) => {
+    const f = m.querySelector('#cpForm'), msg = m.querySelector('#cpMsg');
+    const run = async (nw) => {
+      msg.style.color = 'var(--muted)'; msg.textContent = 'جارٍ الحفظ…';
+      if (!navigator.onLine) { msg.style.color = 'var(--bad)'; msg.textContent = 'تغيير كلمة المرور يحتاج اتصالاً بالإنترنت.'; return; }
+      try {
+        const res = [];
+        for (const cfg of o.cfgs) res.push(await Api.call('setPassword', { oldPassword: f.old ? f.old.value : '', newPassword: nw }, cfg));
+        o.cfgs.forEach((cfg, i) => { cfg.sk = res[i].sk; });
+        await Lock.set(nw);
+        closeModal();
+        await o.onDone(nw);
+        toast(nw ? 'حُفظت كلمة المرور' : 'أُزيلت كلمة المرور');
+      } catch (e) {
+        msg.style.color = 'var(--bad)';
+        msg.textContent = e.code === 'BAD_PASSWORD' ? 'كلمة المرور الحالية غير صحيحة.' : e.code === 'WEAK_PASSWORD' ? 'كلمة المرور قصيرة جداً.' : apiMsg(e.code || 'NETWORK');
+      }
+    };
+    f.onsubmit = (ev) => {
+      ev.preventDefault();
+      if (f.nw.value !== f.nw2.value) { msg.style.color = 'var(--bad)'; msg.textContent = 'التأكيد لا يطابق كلمة المرور الجديدة.'; return; }
+      if (!f.nw.value && !o.allowRemove) return;
+      run(f.nw.value);
+    };
+    const rm = m.querySelector('#cpRemove');
+    if (rm) rm.onclick = () => { if (!f.old.value) { msg.style.color = 'var(--bad)'; msg.textContent = 'أدخل كلمة المرور الحالية أولاً.'; return; } run(''); };
+  });
+}
+
+function staffCfgs() { return APP.config.role === 'viewer' ? APP.config.sections : [APP.config]; }
+async function saveStaffConfig() {
+  if (APP.config.role === 'viewer') { const s0 = APP.config.sections[0]; Object.assign(APP.config, { url: s0.url, token: s0.token, sk: s0.sk }); }
+  await Store.setMeta('config', APP.config);
+}
+function openChangePassword() {
+  const c = APP.config;
+  changePasswordModal({ cfgs: staffCfgs(), hasPass: !!c.passRequired, allowRemove: c.role !== 'director',
+    onDone: async (nw) => { c.passRequired = !!nw; c.passDefault = false; await saveStaffConfig(); render(); } });
+}
+// عند انتهاء الجلسة (تغيرت كلمة المرور من جهاز آخر)
+async function reauth(cfg, label) {
+  if (APP.reauthOpen) return false;
+  APP.reauthOpen = true;
+  const r = await askPassword({ cfg, title: 'أدخل كلمة المرور', sub: (label ? label + ': ' : '') + 'تغيّرت كلمة المرور أو انتهت الجلسة على هذا الجهاز.' });
+  APP.reauthOpen = false;
+  if (!r) return false;
+  cfg.sk = r.sk; APP.config.passRequired = true;
+  await Lock.set(r.pw);
+  await saveStaffConfig();
+  return true;
+}
+
+function roleLabelOf(r) { return { director: 'المدير', supervisor: 'مشرف', sheikh: 'شيخ / معلمة', viewer: 'مشرف عام (اطلاع)' }[r] || r; }
+
+// ============ صفحة الحساب: كلمة المرور، الإشعارات، الدليل ============
+function viewAccount() {
+  const c = APP.config, viewer = c.role === 'viewer';
+  const s = Q.settings();
+  const ps = Push.state();
+  const pushInfo = {
+    director: 'ملخص يومي الساعة 7 مساءً: عدد من سُمِّع، والمعدل، والحلقات المتأخرة في المزامنة، والغياب المتكرر.',
+    supervisor: 'ملخص يومي الساعة 7 مساءً لحال القسم.',
+    sheikh: 'تذكير الساعة 7 مساءً إذا بقي طلاب لم يُسمَّعوا أو واجبات للغد لم تُعتمد.',
+    viewer: 'ملخص يومي الساعة 7 مساءً لكل قسم مضاف.'
+  }[c.role];
+  mount(header('الحساب', viewer ? 'المشرف العام' : (s.section === 'girls' ? 'قسم البنات' : 'قسم البنين') + ' · ' + (s.batch || ''), { noSync: viewer }) + '<main class="pg">' +
+    '<div class="card" style="gap:0"><div class="kv"><span>الاسم</span><b>' + esc(c.name || roleLabelOf(c.role)) + '</b></div><div class="kv"><span>الصلاحية</span><b>' + roleLabelOf(c.role) + '</b></div>' +
+    (viewer ? c.sections.map((x) => '<div class="kv"><span>' + (x.section === 'girls' ? 'قسم البنات' : 'قسم البنين') + '</span><b style="font-size:13px">' + esc(x.batch || '') + '</b></div>').join('') : '') + '</div>' +
+    '<section class="card"><div class="between"><span class="h2">كلمة المرور</span>' + (c.passRequired ? '<span class="pill t-ok">مفعّلة 🔒</span>' : '<span class="pill t-mute">غير مفعّلة</span>') + '</div>' +
+    (c.passDefault ? '<div class="banner warn">تستخدم كلمة المرور الافتراضية. غيّرها الآن لحماية بيانات القسم.</div>' : '') +
+    '<div class="sub" style="line-height:1.8">' + (c.passRequired ? 'يُقفل التطبيق عند فتحه وبعد ترك الجهاز 10 دقائق، ولا يدخل أحد من جهاز آخر برابطك دون كلمة المرور.' : 'يمكنك وضع كلمة مرور تحمي التطبيق إن وقع جوالك في يد غيرك.') + '</div>' +
+    '<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn grow" data-act="changePw">' + (c.passRequired ? 'تغيير كلمة المرور' : 'تعيين كلمة مرور') + '</button>' + (c.passRequired ? '<button class="btn sec" data-act="lockNow">قفل الآن</button>' : '') + '</div></section>' +
+    '<section class="card"><div class="between"><span class="h2">إشعارات الجوال</span>' + (ps.on ? '<span class="pill t-ok">مفعّلة</span>' : '<span class="pill t-mute">غير مفعّلة</span>') + '</div>' +
+    '<div class="sub" style="line-height:1.8">' + esc(pushInfo) + '</div>' + pushControls() + '</section>' +
+    '<button class="btn sec block" data-act="goGuide">دليل الاستخدام</button>' +
+    '<button class="btn danger block" data-act="logout">تسجيل الخروج من هذا الجهاز</button></main>' + nav('/account'));
+}
+function pushControls() {
+  const ps = Push.state();
+  if (!Push.supported()) return '<div class="banner warn" style="font-weight:400">' + (ENV.ios && !ENV.standalone() ? 'في الآيفون تعمل الإشعارات بعد تثبيت التطبيق على الشاشة الرئيسية وفتحه من الأيقونة.' : 'هذا المتصفح لا يدعم الإشعارات. استخدم Chrome أو Safari حديثاً.') + '</div>';
+  if (Push.blocked()) return '<div class="banner bad" style="font-weight:400">الإشعارات ممنوعة لهذا التطبيق. افتح إعدادات الجوال ← الإشعارات، واسمح بها ثم ارجع هنا.</div>';
+  return '<div class="row" style="gap:8px;flex-wrap:wrap">' + (ps.on
+    ? '<button class="btn sec grow" data-act="pushTest">إرسال إشعار تجريبي</button><button class="btn sec" data-act="pushOff">إيقاف</button>'
+    : '<button class="btn grow" data-act="pushOn">تفعيل الإشعارات</button>') + '</div>';
+}
+
+// ============ إشعارات الجوال (Web Push) ============
+// الخادم يرسل إشعاراً فارغاً يوقظ عامل الخدمة، فيجلب الرسالة من «صندوق» الاشتراك ويعرضها.
+const PUSH_KEY = 'hbkh_push_v1';
+const Push = {
+  supported() { return 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window && (location.protocol === 'https:' || location.hostname === 'localhost'); },
+  blocked() { return 'Notification' in window && Notification.permission === 'denied'; },
+  state() { try { return JSON.parse(localStorage.getItem(PUSH_KEY) || '{}'); } catch (e) { return {}; } },
+  saveState(s) { try { localStorage.setItem(PUSH_KEY, JSON.stringify(s)); } catch (e) { /* لا شيء */ } },
+  // الحسابات التي يُربط بها هذا الجهاز
+  cfgs() {
+    if (APP.config) return staffCfgs();
+    return Parent.list().map((c) => ({ url: c.url, token: c.token, sk: c.sk || '' }));
+  },
+  async writeSwConfig(cfgs) {
+    const servers = Array.from(new Set(cfgs.map((c) => c.url)));
+    const cache = await caches.open('hbkh-push');
+    await cache.put('/__push-cfg', new Response(JSON.stringify({ servers }), { headers: { 'Content-Type': 'application/json' } }));
+  },
+  b64ToBytes(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; const b = atob(s); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; },
+  async enable() {
+    if (!this.supported()) throw new ApiError('PUSH_UNSUPPORTED');
+    const perm = await Notification.requestPermission();
+    if (perm !== 'granted') throw new ApiError('PUSH_DENIED');
+    const cfgs = this.cfgs();
+    if (!cfgs.length) throw new ApiError('NOT_SUBSCRIBED');
+    const key = (await Api.call('pushKey', {}, cfgs[0])).key;
+    const reg = await navigator.serviceWorker.ready;
+    let sub = await reg.pushManager.getSubscription();
+    if (sub && this.state().key && this.state().key !== key) { await sub.unsubscribe(); sub = null; }
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: this.b64ToBytes(key) });
+    for (const cfg of cfgs) await Api.call('pushSubscribe', { endpoint: sub.endpoint }, cfg);
+    await this.writeSwConfig(cfgs);
+    this.saveState({ on: true, endpoint: sub.endpoint, key, at: Date.now() });
+    return sub;
+  },
+  async disable() {
+    const st = this.state();
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      const sub = await reg.pushManager.getSubscription();
+      const ep = (sub && sub.endpoint) || st.endpoint;
+      if (ep) for (const cfg of this.cfgs()) { try { await Api.call('pushUnsubscribe', { endpoint: ep }, cfg); } catch (e) { /* لا شيء */ } }
+      if (sub) await sub.unsubscribe();
+    } catch (e) { /* لا شيء */ }
+    this.saveState({ on: false });
+  },
+  async test() {
+    const st = this.state(), cfg = this.cfgs()[0];
+    const r = await Api.call('pushTest', { endpoint: st.endpoint }, cfg);
+    return r.sent > 0;
+  },
+  // يُستدعى عند فتح التطبيق: يجدد الربط مرة يومياً (قد يتغير عنوان الاشتراك، أو يُضاف ابن أو قسم)
+  async refresh() {
+    const st = this.state();
+    if (!st.on || !this.supported() || Notification.permission !== 'granted' || !navigator.onLine) return;
+    if (st.at && Date.now() - st.at < 86400000 && st.n === this.cfgs().length) return;
+    try { await this.enable(); const s = this.state(); s.n = this.cfgs().length; this.saveState(s); } catch (e) { /* يُعاد لاحقاً */ }
+  }
+};
+API_MESSAGES.PUSH_UNSUPPORTED = 'هذا الجهاز لا يدعم الإشعارات. في الآيفون ثبّت التطبيق على الشاشة الرئيسية أولاً.';
+API_MESSAGES.PUSH_DENIED = 'لم يُسمح بالإشعارات. اسمح بها من إعدادات الجوال ثم أعد المحاولة.';
+API_MESSAGES.NOT_SUBSCRIBED = 'الإشعارات غير مفعّلة على هذا الجهاز.';
+API_MESSAGES.PASSWORD_REQUIRED = 'يلزم إدخال كلمة المرور.';
+API_MESSAGES.BAD_PASSWORD = 'كلمة المرور غير صحيحة.';
+API_MESSAGES.TOO_MANY = 'محاولات خاطئة كثيرة. انتظر 15 دقيقة ثم أعد المحاولة.';
+API_MESSAGES.WEAK_PASSWORD = 'كلمة المرور قصيرة جداً (4 على الأقل).';
+
+async function pushToggle(on) {
+  try {
+    if (on) { await Push.enable(); const s = Push.state(); s.n = Push.cfgs().length; Push.saveState(s); toast('فُعّلت الإشعارات ✓'); }
+    else { await Push.disable(); toast('أُوقفت الإشعارات'); }
+  } catch (e) { toast(e instanceof ApiError ? apiMsg(e.code) : 'تعذر تفعيل الإشعارات على هذا الجهاز (' + (e.name || e.message || e) + '). تأكد من الإنترنت، وفي الآيفون ثبّت التطبيق أولاً.', 6000); }
+  render();
+}
+
+// ============ دليل الاستخدام داخل التطبيق ============
+const GUIDE = {
+  sheikh: ['دليل الشيخ / المعلمة', [
+    ['التفعيل والتثبيت', ['افتح رابط التفعيل الذي أرسله المدير.', 'أندرويد: افتحه في Chrome ثم اضغط «تثبيت».', 'آيفون: افتحه في Safari، واضغط «نسخ رابط التفعيل»، ثم زر المشاركة ← «إضافة إلى الشاشة الرئيسية». افتح الأيقونة واضغط «لصق رابط التفعيل».', 'الرابط خاص بك، فلا تشاركه.']],
+    ['التسميع اليومي', ['افتح «الأجندة»، وابدأ بأول طالب في البطاقة المميزة.', 'اختر الحضور، ثم عدّل النطاق والأخطاء إن لزم. التقدير يُحسب تلقائياً، ويمكنك تغييره يدوياً.', 'اضغط «حفظ التسميع»، فتظهر شاشة «واجب الغد».']],
+    ['واجب الغد', ['يقترح النظام الواجب تلقائياً لكل مسار.', 'اضغط «اعتماد الكل والانتقال للطالب التالي»، أو «تعديل» لتغيير مسار.', 'لا يرى ولي الأمر إلا الواجب المعتمد.', 'الواجبات غير المعتمدة تظهر في شريط «بانتظار اعتمادك» أعلى الأجندة.']],
+    ['المزامنة ودون إنترنت', ['التسميع يُحفظ على جهازك فوراً، ويُرسل تلقائياً كل 5 دقائق عند توفر الإنترنت.', 'زر «المزامنة ← مزامنة الآن» يرسل فوراً.', 'لا تسجّل الخروج قبل أن يصبح عدد «بانتظار الإرسال» صفراً.']],
+    ['كلمة المرور والإشعارات', ['من «الحساب» يمكنك وضع كلمة مرور تحمي التطبيق، أو تغييرها.', 'إن نسيتها: اطلب من المدير إزالتها، ثم سجّل الخروج وافتح رابطك من جديد.', 'فعّل «إشعارات الجوال» ليصلك تذكير مساءً إذا بقي طلاب لم يُسمَّعوا.']]
+  ]],
+  director: ['دليل المدير', [
+    ['البدء', ['الدخول: رابط الخادم ورمز المدير، ثم كلمة المرور (الافتراضية 11223344، وغيّرها فوراً من «الحساب»).', 'الترتيب: أضف المشايخ، ثم الحلقات، ثم الطلاب (يدوياً أو باستيراد ملف CSV).']],
+    ['المشايخ والمشرفون', ['«الإدارة ← المشايخ والمشرفون ← إضافة».', 'الصلاحيات: شيخ (يسجّل التسميع)، ومشرف (يرصد الاختبارات ويطّلع)، ومشرف عام (يطّلع على ملخص القسم فقط).', 'اضغط «رابط التفعيل» وأرسله بالواتساب. إصدار رابط جديد يوقف القديم.', 'إن نسي أحدهم كلمة مروره: «تعديل» ← «إزالة كلمة المرور».', 'إيقاف الحساب يُبطل رمزه فوراً.']],
+    ['الطلاب وأولياء الأمور', ['«الإدارة ← الطلاب ← روابط أولياء الأمور»: اختر الحلقة ثم «إصدار الروابط».', 'أرسل الرابط بالواتساب، أو اطبع بطاقات QR (8 في الصفحة).', 'الروابط تُحفظ على جهاز الإصدار فقط، فاطبع وأرسل منه.', 'نقل الطالب لحلقة أخرى من «تعديل / نقل» ينقل معه سجلاته.']],
+    ['المتابعة والتقارير', ['«اللوحة»: المعدل العام، والحضور، وحالة كل حلقة، والتنبيهات.', '«التقارير»: الحلقة، والطالب، والغياب (مع واتساب)، والتقرير الشامل. كلها تُطبع أو تُحفظ PDF، وتُصدَّر إلى Excel.', '«الاختبارات»: رصد أو جدولة لحلقة كاملة، وطباعة الشهادة.']],
+    ['المشرف العام', ['أضف شخصاً بصلاحية «مشرف عام»، وأرسل له رابط التفعيل.', 'يرى ملخص القسم دون أسماء أولياء الأمور أو تعديل أي بيانات.', 'لمتابعة القسمين معاً: يرسل له مدير كل قسم رابطاً، فيضيف الثاني من «إضافة القسم الآخر».']],
+    ['نهاية الدفعة', ['«الإعدادات ← أرشفة الدفعة» يقفل الدفعة للاطلاع فقط.', 'للدفعة الجديدة: ملف Google Sheets جديد بالكود نفسه، ثم setup والنشر، وتفعيل التطبيق برابطه.']]
+  ]],
+  supervisor: ['دليل المشرف', [
+    ['المهام', ['«اللوحة» و«التقارير» للاطلاع على القسم.', '«الاختبارات»: رصد الدرجات وطباعة الشهادات.', 'لا يملك المشرف تعديل المشايخ أو الطلاب.']],
+    ['الأمان والإشعارات', ['من «الحساب»: تعيين كلمة مرور وتفعيل الملخص اليومي على الجوال.']]
+  ]],
+  viewer: ['دليل المشرف العام', [
+    ['الاطلاع', ['تعرض الشاشة الإجمالي للقسمين، ثم بطاقة لكل قسم. اضغط البطاقة لعرض حلقاتها.', 'غيّر النطاق: اليوم، أو 7 أيام، أو 30 يوماً، أو فترة محددة.', 'الشاشة للاطلاع فقط، ولا تعرض بيانات أولياء الأمور.']],
+    ['إضافة القسم الآخر', ['اطلب من مدير القسم الآخر رابط «مشرف عام».', 'اضغط «إضافة القسم الآخر» والصق الرابط.']],
+    ['الأمان والإشعارات', ['من «الحساب»: كلمة المرور (تُطبَّق على القسمين)، والملخص اليومي على الجوال.']]
+  ]],
+  student: ['دليل ولي الأمر', [
+    ['فتح الصفحة', ['امسح رمز QR بكاميرا الجوال، أو افتح الرابط الذي وصلك بالواتساب.', 'لتفتحها بضغطة واحدة ثبّتها على الشاشة الرئيسية (اتبع البطاقة الظاهرة أعلى الصفحة).', 'لأكثر من ابن: افتح رابط كل ابن، فتظهر أسماؤهم أعلى الصفحة.']],
+    ['ما تعرضه الصفحة', ['الواجب القادم بعد اعتماد الشيخ.', 'نتيجة آخر تسميع وملاحظة الشيخ.', 'معدل الشهر، والحضور، والتقدم، والاختبارات.']],
+    ['الحماية والإشعارات', ['«تعيين كلمة مرور» يمنع غيرك من فتح الصفحة برابطك.', '«تفعيل الإشعارات» يصلك به نتيجة التسميع وواجب الغد. في الآيفون يلزم تثبيت الصفحة أولاً.']]
+  ]]
+};
+function guideHtml(role) {
+  const g = GUIDE[role] || GUIDE.sheikh;
+  return '<div class="h1">' + esc(g[0]) + '</div>' + g[1].map(([t, items], i) =>
+    '<details class="card"' + (i === 0 ? ' open' : '') + '><summary class="h2" style="cursor:pointer;min-height:32px">' + esc(t) + '</summary><ul class="sub" style="margin:6px 0 0;padding-inline-start:20px;line-height:1.9;font-size:14px;color:var(--ink2)">' +
+    items.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul></details>').join('');
+}
+function viewGuide() {
+  const role = APP.config ? APP.config.role : 'student';
+  mount(header('دليل الاستخدام', roleLabelOf(role), { back: true, noSync: true }) + '<main class="pg">' + guideHtml(role) +
+    (role === 'director' ? '<details class="card"><summary class="h2" style="cursor:pointer">أدلة الأدوار الأخرى</summary>' + ['sheikh', 'supervisor', 'viewer', 'student'].map((r) => guideHtml(r)).join('') + '</details>' : '') + '</main>');
+}
+function parentGuideModal() { modal(guideHtml('student') + '<button class="btn block" data-act="closeModal">حسناً</button>'); }
+
 // ============ الأحداث ============
 const ACTIONS = {
   goSync: () => go('/sync'),
@@ -2301,7 +2760,8 @@ const ACTIONS = {
     const n = Sync.pendingCount();
     const ok = await confirmBox('تسجيل الخروج', n ? 'يوجد ' + n + ' تسميعات لم تُرسل بعد وستُحذف من هذا الجهاز. يُفضّل المزامنة أولاً.' : 'ستُحذف بيانات الحلقة من هذا الجهاز، ويمكنك التفعيل مجدداً بالرابط.', 'تسجيل الخروج', true);
     if (!ok) return;
-    await Store.wipe(); APP.config = null; history.replaceState(null, '', location.pathname); render();
+    try { await Push.disable(); } catch (e) { /* لا شيء */ }
+    closeModal(); await Store.wipe(); APP.config = null; APP.locked = false; history.replaceState(null, '', location.pathname); render();
   },
   // الإدارة
   adTab: (d) => { APP.ui.adTab = d.v; render(); },
@@ -2389,6 +2849,36 @@ const ACTIONS = {
   examCsv: () => downloadFile('الاختبارات_' + todayISO() + '.csv', toCSV([['الطالب', 'الحلقة', 'الاختبار', 'من سورة', 'إلى سورة', 'الموعد', 'الحالة', 'الدرجة', 'التقدير', 'المختبر']].concat(
     Store.all('Exams').map((e) => { const st = Store.get('Students', e.studentId) || {}; const r = parseOr(e.range) || {}; return [st.name, (Q.halaqa(st.halaqaId) || {}).name, e.title, surahName(r.from), surahName(r.to), e.date, (EXAM_STATUS[e.status] || [''])[0], e.score, e.grade, e.examiner]; })))),
   goSettings: () => go('/settings'),
+  goAccount: () => go('/account'),
+  goGuide: () => go('/guide'),
+  changePw: () => openChangePassword(),
+  lockNow: () => { if (Lock.get()) { APP.locked = true; render(); } },
+  forgotPw: () => forgotPwModal(),
+  pushOn: () => pushToggle(true),
+  pushOff: () => pushToggle(false),
+  pushTest: async () => { try { toast((await Push.test()) ? 'أُرسل إشعار تجريبي، سيصل خلال ثوانٍ' : 'تعذر الإرسال، أعد تفعيل الإشعارات', 4000); } catch (e) { toast(apiMsg(e.code || 'NETWORK'), 4000); } },
+  resetPw: async (d) => {
+    const isStu = d.k === 'studentId', row = Store.get(isStu ? 'Students' : 'Staff', d.id);
+    if (!(await confirmBox('إزالة كلمة المرور', 'ستُزال كلمة مرور ' + (isStu ? 'صفحة ولي أمر ' : '') + (row ? row.name : '') + '، ويستطيع بعدها الدخول برابطه ثم وضع كلمة جديدة.', 'إزالة'))) return;
+    try { await Api.call('resetPassword', { [d.k]: d.id }); if (row) { row[isStu ? 'hasParentPass' : 'hasPass'] = 0; Store.ver++; } toast('أُزيلت كلمة المرور'); Sync.run(); render(); } catch (e) { toast(apiMsg(e.code || 'NETWORK')); }
+  },
+  ovSec: (d) => { APP.ui.ovSec = d.v; viewOverview(); },
+  ovRefresh: () => { if (!navigator.onLine) { toast('لا يوجد اتصال بالإنترنت'); return; } ovLoad(true); },
+  ovAddSec: () => ovAddSecModal(),
+  pUnlock: async () => {
+    const i = num(APP.ui.pIdx), l = Parent.list(), c = l[i]; if (!c) return;
+    const r = await askPassword({ cfg: { url: c.url, token: c.token }, title: 'كلمة مرور الصفحة', sub: c.name || '' });
+    if (!r) return;
+    c.sk = r.sk; c.error = null; c.at = 0; Parent.save(l); await Lock.set(r.pw); parentRefresh(i); viewParent();
+  },
+  pSetPw: () => {
+    const i = num(APP.ui.pIdx), l = Parent.list(), c = l[i]; if (!c || !c.data) return;
+    const cfg = { url: c.url, token: c.token, sk: c.sk || '' };
+    changePasswordModal({ cfgs: [cfg], hasPass: !!c.data.student.hasPass, allowRemove: true, note: 'تُطلب عند فتح الصفحة، وعند فتح رابطك من جهاز آخر.',
+      onDone: async (nw) => { const l2 = Parent.list(); l2[i].sk = cfg.sk; l2[i].data.student.hasPass = !!nw; Parent.save(l2); if (!nw && !l2.some((x) => x.sk)) await Lock.set(''); parentRefresh(i); viewParent(); } });
+  },
+  pGuide: () => parentGuideModal(),
+  pForgetAll: async () => { try { localStorage.removeItem(PARENT_KEY); localStorage.removeItem(PARENT_LOCK_KEY); } catch (e) { /* لا شيء */ } closeModal(); APP.locked = false; history.replaceState(null, '', location.pathname); render(); },
   backup: () => {
     const data = { exportedAt: new Date().toISOString(), settings: Q.settings() };
     TABLES.forEach((t) => { data[t] = Store.all(t); });
@@ -2436,11 +2926,16 @@ async function boot() {
   APP.deviceId = Store.meta.deviceId || Math.random().toString(36).slice(2, 6);
   if (!Store.meta.deviceId) await Store.setMeta('deviceId', APP.deviceId);
   APP.config = Store.meta.config || null;
+  APP.locked = !!(APP.config ? Store.meta.lock : (Parent.list().length && Lock.get()));
   if (location.protocol === 'https:') { const base = location.origin + location.pathname.replace(/index\.html$/, ''); if (Store.meta.appUrl !== base) await Store.setMeta('appUrl', base); }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
   Sync.on(() => {
     refreshChrome();
+    if (!Sync.running && Sync.lastError === 'PASSWORD_REQUIRED' && APP.config && !APP.locked) {
+      Sync.lastError = null;
+      reauth(APP.config).then((ok) => { if (ok) Sync.run(); });
+    }
     // تحديث القوائم بعد السحب (دون المساس بالنماذج المفتوحة)
     if (!Sync.running && ['/agenda', '/students', '/sync', '/admin', '/dash', '/exams'].includes(APP.route) && !$('#modal') && !['stSearch', 'exSearch'].includes(document.activeElement && document.activeElement.id)) {
       const y = window.scrollY; render(); window.scrollTo(0, y);
@@ -2455,8 +2950,9 @@ async function boot() {
   if (location.hash.startsWith('#join=')) handleJoin();
   else if (location.hash.startsWith('#p=')) handleParent();
   else render();
-  if (APP.config) { Sync.start(); if (navigator.onLine) Sync.run(); }
-  window.addEventListener('pageshow', (e) => { if (e.persisted && APP.config && navigator.onLine) Sync.run(); });
+  if (APP.config && APP.config.role !== 'viewer') { Sync.start(); if (navigator.onLine && !APP.locked) Sync.run(); }
+  setTimeout(() => Push.refresh(), 4000);
+  window.addEventListener('pageshow', (e) => { if (e.persisted && APP.config && APP.config.role !== 'viewer' && navigator.onLine) Sync.run(); });
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     navigator.serviceWorker.register('sw.js').catch(() => {});
